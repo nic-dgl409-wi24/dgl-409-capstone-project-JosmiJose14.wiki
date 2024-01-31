@@ -36,23 +36,23 @@ UnityStock Hub, a React.js-based inventory management application, focuses on he
 - Managers/Admin: Overseeing multiple departments, ensuring efficient stock.
 - managementEmployers: Sector-specific employees responsible for maintaining stock accuracy.
 ## **Financing needs**
-## **Development Costs**
+### **Development Costs**
 - Software development tools and licenses.
 - Developer salaries and project management costs.
 
-## **Marketing and Launch**
+### **Marketing and Launch**
 - Marketing materials and strategies.
 - Launch event expenses.
 
-## **Operational Costs**
+### **Operational Costs**
 - Server and hosting fees.
 - Ongoing maintenance and support.
 ## **Key people**
--**Developer - Josmi Jose:**
+**Developer - Josmi Jose:**
 - With an impressive 7 years of experience in software development, Josmi Jose is a pivotal asset to the UnityStock Hub team.
 -  Her expertise spans across various aspects of software creation, including but not limited to, system architecture, coding, and feature development.
 
-## **Testing and Quality Assurance - Colleagues:**
+**Testing and Quality Assurance - Colleagues:**
 -  The testing team, comprising of my colleagues, plays a critical role in the success of UnityStock Hub.
 -  They bring varied experiences in software testing and quality assurance, crucial for ensuring the reliability and user-friendliness of the application.
 
@@ -98,11 +98,11 @@ Our vision is to become a leading provider of inventory management solutions in 
  Organizations, especially nursing homes, face challenges in managing a variety of commodities across different departments.
  The current method, often reliant on Excel sheets, lacks efficiency and real-time accuracy.
 ## **Solutions**
--Connecting Divisions and Simplifying Stock Data**
+**Connecting Divisions and Simplifying Stock Data**
 - Develop an intuitive user interface for enhanced user experience.
 - Optimize spreadsheet capabilities to ensure efficient stock management.
 - Implement real-time information features for up-to-the-minute stock details.
-## **Centralization of Stock Data**
+ **Centralization of Stock Data**
 -Consolidate stock data across all divisions to achieve centralization.
 - Introduce subcategories for precise tracking in various sectors.
 
@@ -131,7 +131,7 @@ UnityStock Hub’s direct competitors include TradeGecko, Fishbowl, Epicor Kinet
 - Success Factors of Competitors:
  Competitors like TradeGecko and Fishbowl have established market presence and robust features, appealing to a broad customer base.
 
-## **Competitive advantage and differentiator**
+ **Competitive advantage and differentiator**
 - Reasons to Choose UnityStock Hub:
 
   Customers might prefer UnityStock Hub due to its specialization in healthcare inventory management, specifically tailored to the needs of care homes.
@@ -140,36 +140,27 @@ UnityStock Hub’s direct competitors include TradeGecko, Fishbowl, Epicor Kinet
 
   Unlike its competitors, UnityStock Hub offers a unique combination of a user-friendly interface and advanced centralization features, making it more appealing to healthcare facilities.
 
-
-
 - Unique Solutions Offered:
 
   UnityStock Hub specializes in cross-industry applicability with a focus on the healthcare sector, offering solutions that are specifically designed to meet the complex needs of this industry.
 
 ## **02.Sales and marketing**
-## **Key Customers:**
+**Key Customers:**
 UnityStock Hub's primary customers are administrators and managers of healthcare facilities, particularly in care homes.
 
 Understanding their specific needs is crucial, including compliance with healthcare regulations, ease of use, and efficiency in inventory management.
-## **Digital Platforms:**
+**Digital Platforms:**
 Utilizing digital channels such as social media, email marketing, and targeted online advertising to create awareness and engage with potential customers.
-## **Pricing Strategy:**
+**Pricing Strategy:**
 Implementing a competitive pricing strategy that may include subscription-based models, tiered pricing depending on the size of the organization, and volume discounts.
-## **Distribution Channels:**
+**Distribution Channels:**
 Distributing the software primarily through direct online sales, and potentially through partnerships with healthcare technology providers.
-
-## **Sales and Marketing Highlights:**
-
+### **Sales and Marketing Highlights:**
 **Digital Campaigns:**
-
 Leveraging digital platforms to raise awareness about UnityStock Hub, targeting healthcare professionals and decision-makers in the care home sector.
-
 **Collaborations and Partnerships:**
-
 Establishing partnerships with healthcare associations and organizations for joint marketing efforts and greater market penetration.
-
 **Incentives for Early Adopters:**
-
 Providing incentives like special pricing or additional features for early adopters to encourage quick adoption and gain market traction.
 
 ## **03.Action plan**
@@ -201,14 +192,17 @@ Development Phase (Week 4-12):
 
 - Build the user interface using React.js.
 - Expanding the spreadsheet for dynamic stock data management.
-## Testing and Refinement (Week 12-14):
+
+Testing and Refinement (Week 12-14):
 - Conduct comprehensive testing of the application.
 -  Collect feedback and implement necessary refinements.
 -  Key individuals: Quality Assurance Team and Test Users.
-## Launch and Deployment (Week 14-16):
+
+ Launch and Deployment (Week 14-16):
 -  Officially released UnityStock Hub to the target audience.
 -  Implement user training and support systems.
-## **Risk Management and Contingencies:**
+
+**Risk Management and Contingencies:**
 - Risk Assessment: Regularly assess risks like technology delays, market changes, or funding issues.
 -  External Dependencies: Maintain strong relationships with suppliers and partners, ensuring timely delivery and support.
 
