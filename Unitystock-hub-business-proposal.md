@@ -1,53 +1,5 @@
-# Unitystock hub business proposa;
+# Unitystock hub business proposal
 
-
-
-# **Table of Contents**
-**Executive summary..........................................................................** 
-
-Project objectives...............................................................................3
-
-Business description………..............................................................4 
-
-Products and services........................................................................5 
-
-MVP…..............................................................................................5 
-
-User Stories.......................................................................................5 
-
-Technical stack................................................................................. 6 
-
-Target Users......................................................................................6 
-
-Financial needs ................................................................................7
-
-Key people........................................................................................7 
-
-Risk assessment and contigency plan ..............................................8 
-
-**Business overview...........................................................................9** 
-
-Business description.........................................................................9 
-
-Mission, vision, values.....................................................................10
-
-Problem Statement...........................................................................11
-
-Unique Selling Proposition (USP) ..................................................12 
-
-The market.......................................................................................12
-
-The competition...............................................................................13
-
-**Sales and marketing**.......................................................................15
-
-**Action plan**......................................................................................17
-
-Project objectives.............................................................................17
-
-**Future Enhancements....................................................................**19
-
-**Conclusion……………………………….………………………..20**
 # **Executive summary**
  UnityStock Hub is undergoing a strategic pivot to focus exclusively on healthcare facilities, with a particular emphasis on care homes. This specialized direction leverages the integration of a React.js frontend with conventional spreadsheet systems like Google Sheets, enhanced by Axios for efficient data communication. This transformation aims to offer a customized approach to inventory management, addressing the unique needs of the healthcare sector. The application, built on React.js, provides a centralized platform for effective stock data management, ensuring timely decision-making through real-time updates. It boasts a user-friendly interface and a spreadsheet database, making it ideal for healthcare organizations of different sizes.
 ## **Project objectives**
