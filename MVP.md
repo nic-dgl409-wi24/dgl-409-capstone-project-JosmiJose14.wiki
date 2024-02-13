@@ -92,8 +92,9 @@ The inventory management sector boasts several competitors, each offering soluti
 
 **Competitors:**
 
+|![]()||
+|-- | -- |
 |![alt text](images/tradegecko.png)|TradeGecko: TradeGecko provides a cloud-based inventory management platform primarily aimed at small to medium-sized businesses. Its offerings include inventory tracking, order management, and sales analytics tools.|
-| :-: | :- |
 |![alt text](images/fishbowl.png)|Fishbowl stands out as a popular inventory management software integrated with QuickBooks. It targets businesses across various industries, offering advanced features for inventory tracking, manufacturing, and asset management.|
 |![alt text](images/Epicor-Kinetic.jpg)|Targeting large enterprises, Epicor Kinetic offers an enterprise-level inventory management solution. It encompasses comprehensive features for inventory optimization, warehouse management, and supply chain visibility.|
 |![alt text](images/Sortly.png)|Sortly offers a user-friendly inventory management app known for its simplicity. It caters to small businesses and individuals seeking easy-to-use solutions for organizing and tracking inventory using customizable tags and labels.
