@@ -413,74 +413,97 @@ In my Capstone project, I'm excited to leverage my expertise to develop a Stock 
 # Wireframes
 
 **Landing page**
+
 ![alt text](<images/wireframe-Landing Page.png>)
 
 **Login page**
+
 ![alt text](<images/wireframe-Login Page.png>)
 
 **User Registration page** 
+
 ![alt text](<images/wireframe-Registration Page.png>)
 
 **Profile page** 
+
 ![alt text](<images/wireframe-Profile Page.png>)
 
 **Division page**
+
 ![alt text](<images/wireframe-Division Page.png>)
 
 **Sub-Division Page**
+
 ![alt text](<images/wireframe-Sub Division Page.png>)
 
 **Search page.**
+
 ![alt text](<images/wireframe-Search Page.png>)
 
 **Add Division page.**
+
 ![alt text](<images/wireframe-Add Category.png>)
 
 **Add sub-division page.**
+
 ![alt text](<images/wireframe-Add Sub-Category.png>)
 
 **Add Inventory Page**
+
 ![alt text](<images/wireframe-Add New Item Page.png>)
 
 # **Mockups - [Prototype](https://www.figma.com/file/GU7MTHtGRk0M76bAR6JgEe/Mockups-unitystock-hub?type=design&node-id=1%3A564&mode=dev&t=zSrPidTqt9Ma4pLE-1)**
 
 **Landing page**
+
 ![alt text](<images/Landing Page.png>)
 
 **Login  Page**
+
 ![alt text](<images/Login Page.png>)
 
 **Registration Page**
+
 ![alt text](<images/Registration Page.png>)
 
 **Profile Page**
+
 ![alt text](<images/Profile Page.png>)
 
 **Division Page**
+
 ![alt text](<images/Division Page.png>)
 
 **Subdivision Page**
+
 ![alt text](<images/Sub Division Page.png>)
 
 **Search Page**
+
 ![alt text](<images/Search Page.png>)
 
 **Add Division**
+
 ![alt text](<images/Add Category.png>)
 
 **Add SubDivision**
+
 ![alt text](<images/Add Subcategory.png>)
 
 **Add Inventory**
+
 ![alt text](<images/Add New Item.png>)
 
 **Edit Division**
+
 ![alt text](<images/Edit Category.png>)
 
 **Edit Sub-division**
+
 ![alt text](<images/Edit Subcategory.png>)
 
 **Edit inventory**
+
 ![alt text](<images/EditNew Item.png>)
 
 # Data Model
