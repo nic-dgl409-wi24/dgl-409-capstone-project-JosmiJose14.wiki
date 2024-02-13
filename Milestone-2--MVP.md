@@ -444,43 +444,43 @@ In my Capstone project, I'm excited to leverage my expertise to develop a Stock 
 
 # **Mockups - [Prototype](https://www.figma.com/file/GU7MTHtGRk0M76bAR6JgEe/Mockups-unitystock-hub?type=design&node-id=1%3A564&mode=dev&t=zSrPidTqt9Ma4pLE-1)**
 
-Landing page
+**Landing page**
 ![alt text](<images/Landing Page.png>)
 
-Login  Page
+**Login  Page**
 ![alt text](<images/Login Page.png>)
 
-Registration Page
+**Registration Page**
 ![alt text](<images/Registration Page.png>)
 
-Profile Page
+**Profile Page**
 ![alt text](<images/Profile Page.png>)
 
-Division Page
+**Division Page**
 ![alt text](<images/Division Page.png>)
 
-Subdivision Page
+**Subdivision Page**
 ![alt text](<images/Sub Division Page.png>)
 
-Search Page
+**Search Page**
 ![alt text](<images/Search Page.png>)
 
-Add Division
+**Add Division**
 ![alt text](<images/Add Category.png>)
 
-Add SubDivision
+**Add SubDivision**
 ![alt text](<images/Add Subcategory.png>)
 
-Add Inventory
+**Add Inventory**
 ![alt text](<images/Add New Item.png>)
 
-Edit Division
+**Edit Division**
 ![alt text](<images/Edit Category.png>)
 
-Edit Sub-division
+**Edit Sub-division**
 ![alt text](<images/Edit Subcategory.png>)
 
-Edit inventory
+**Edit inventory**
 ![alt text](<images/EditNew Item.png>)
 
 # Data Model
