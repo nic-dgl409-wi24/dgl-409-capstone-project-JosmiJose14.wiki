@@ -92,7 +92,6 @@ The inventory management sector boasts several competitors, each offering soluti
 
 **Competitors:**
 
-|![]()||
 |-- | -- |
 |![alt text](images/tradegecko.png)|TradeGecko: TradeGecko provides a cloud-based inventory management platform primarily aimed at small to medium-sized businesses. Its offerings include inventory tracking, order management, and sales analytics tools.|
 |![alt text](images/fishbowl.png)|Fishbowl stands out as a popular inventory management software integrated with QuickBooks. It targets businesses across various industries, offering advanced features for inventory tracking, manufacturing, and asset management.|
