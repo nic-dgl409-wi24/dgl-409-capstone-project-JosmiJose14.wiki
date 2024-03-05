@@ -28,7 +28,6 @@
 * Functional testing to verify feature completeness.
 * Performance testing for system responsiveness.
 
-
 **Accessibility Assurance**
 *  Validation of text readability and color contrast.
 *  Make sure every button and link is a portal to the right destination.
@@ -54,3 +53,9 @@
 * Consistent use of design elements across all app components.
 * Responsive Design Implementation.
 * Adaptive design for various devices and screen sizes.
+
+## My KanbanBoard
+
+
+[Kanban Board](https://trello.com/b/ZKgL9YwS)
+![Kanban](kanban.png)
