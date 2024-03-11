@@ -36,3 +36,6 @@ Make the success message in bottom
 
 **Responsive**
 * Responsive need some spacing and alignment fixes
+
+**Footer**
+Make all links working
