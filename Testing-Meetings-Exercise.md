@@ -33,3 +33,6 @@ Make the success message in bottom
 **In-general**
 
 * Authentication and navigation back and forth pages should be working
+
+Responsive
+Responsive need some spacing and alignment fixes
