@@ -30,7 +30,9 @@ To address the milestone for the project, incorporating features identified from
 
 **Benefit:** With these security enhancements, the inventory system is now better protected against unauthorized access, ensuring that sensitive data is secure and access is granted only to users with proper credential.
 
-## Home Page
+## Application Pages
+
+### **Home Page**
 
 **Initial Feedback:** The home page initially caused confusion among users with its "Welcome Back" message and the interplay of background images and buttons, which detracted from the user experience.
 
@@ -38,6 +40,19 @@ To address the milestone for the project, incorporating features identified from
 
 **Result:** The redesigned home page will serves as a clear, engaging entry point that efficiently guides users into the application.
 ![Home page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/2d3a6b74-4579-4277-8efa-251fbb88d37c)
+
+
+### **User Registration and Login Page**
+**Initial Feedback:** Users found the registration process to be cumbersome, and the login page had issues with user detail pop-ups after logging in.
+
+**Enhancements:** The registration flow was streamlined, and success messages were made more intuitive by relocating them to the bottom of the page. The login process was refined to ensure a smoother user experience with clearer navigation for new users.
+
+**Result:** The registration and login process is now more intuitive, encouraging new users to join with less friction and more clarity.
+![Registration Page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/2f522d1e-8934-461f-b27b-39bd894e9ad8)
+
+![Login Page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0a2d0dc4-d0bc-4e95-ab05-6cf055bc1025)
+
+
 
 ## Overall Impact of Enhancements
 Across all these pages, the common theme was simplification, clarification, and enhancement of user interaction. By addressing specific feedback points and implementing targeted improvements,I've made the application not only more intuitive and efficient but also more aligned with the needs and expectations of theusers. The journey from MVP feedback to the current milestone has been deeply informed by user input, driving home the importance of listening to and engaging with the user community at every step of the development process.
