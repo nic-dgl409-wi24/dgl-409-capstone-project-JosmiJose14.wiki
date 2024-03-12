@@ -52,6 +52,40 @@ To address the milestone for the project, incorporating features identified from
 
 ![Login Page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0a2d0dc4-d0bc-4e95-ab05-6cf055bc1025)
 
+### **Profile Page**
+**Initial Feedback:** The profile page initially defaulted to an edit mode, which could be overwhelming for users simply looking to review their information.
+
+**Enhancements:** I will adjust the profile page to default to a view mode, with a clear option to switch to editing. Special attention was given to employee users, ensuring they could easily edit inventory quantities as needed.
+**Result: **The profile page is will be more user-friendly, providing a clear and straightforward way for users to view and edit their information when necessary.
+![Profile page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/69b9e7f9-bb76-444c-836f-7a143887dbbe)
+
+
+## **Department and Subdepartment Pages**
+**Initial Feedback:** Users found the inclusion of unnecessary department items in the menu and experienced issues with subdepartment filters not working correctly.
+
+**Enhancements:** I will refine the menu to remove irrelevant items and fixed the filtering issues, ensuring that users can navigate these pages without confusion or unnecessary clutter.
+
+**Result:** The department and subdepartment pages are will be more streamlined and functional, making it easier for users to find the information they need.
+
+_**Admin View**_
+
+**Department**
+![Department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/9ddd051a-ac97-4430-93de-ce9162909b8f)
+**Add/ Edit Department**
+![Add Department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/bae4454e-a7b7-4caa-bb27-a52b8aa5d07d)
+
+**Sub Department**
+![Sub Department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/9655be4c-4c9a-420a-91a5-e7003269f6bb)
+**Add/ Edit Sub Department**
+![Add sub department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/a89929bf-2c6e-4e28-82a5-19de0d5d0141)
+
+_**Employee View**_
+**Department**
+![Department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/e2a0a24b-0ab4-40fa-9733-5a03f73423f9)
+
+**Sub Department**
+![SubDivision](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/ed065c79-3715-45d1-b7a1-22f70a09b8c2)
+
 
 
 ## Overall Impact of Enhancements
