@@ -6,27 +6,27 @@ To address the milestone for the project, incorporating features identified from
 ### **Basic Inventory Management for Admin**
 * **MVP Feature:** The MVP allowed administrators to add, edit, delete, and view inventory items, providing them with comprehensive control over stock management.
 
-**Enhancements:** Building on this foundation, we refined the user interface for administrative tasks to make it more intuitive. Error handling was improved to provide clearer feedback during inventory management tasks, such as validations for adding or editing items to prevent stock inconsistencies.
+**Enhancements:** Building on this foundation, the user interface for administrative tasks to make it more intuitive. Error handling was improved to provide clearer feedback during inventory management tasks, such as validations for adding or editing items to prevent stock inconsistencies.
 
 **Benefit:** These improvements ensure that administrators can manage inventory more accurately and efficiently, reducing the likelihood of stock discrepancies and enhancing overall operational control.
 
 ### **Basic Inventory Management for Employee**
 * MVP Feature: Employees were enabled to edit and view inventory items, simplifying day-to-day inventory management tasks.
 
-**Enhancements:** We expanded employee capabilities to include more granular edits, such as quantity adjustments directly from the inventory list. The interface was also optimized to make these tasks quicker and more straightforward.
+**Enhancements:** Expanded employee capabilities to include more granular edits, such as quantity adjustments directly from the inventory list. The interface was also optimized to make these tasks quicker and more straightforward.
 
 **Benefit:** These enhancements empower employees to contribute more effectively to inventory accuracy and management, streamlining operations and improving the workflow.
 ### **Google Sheets Integration**
 * MVP Feature: Real-time data synchronization between the React.js application and Google Sheets was established, offering a familiar and accessible way to manage inventory data.
 
-**Enhancements:** To build upon the MVP's Google Sheets integration, we implemented additional error checking and data validation features to ensure the integrity of the data synchronized between the application and Google Sheets.
+**Enhancements:** To build upon the MVP's Google Sheets integration, implemented additional error checking and data validation features to ensure the integrity of the data synchronized between the application and Google Sheets.
 
 **Benefit:** The enhanced integration with Google Sheets now provides a more reliable and robust system for managing inventory data, ensuring that information remains current and reducing the risk of data entry errors.
 
 ### **User Authentication**
 * MVP Feature: A secure login system was implemented to ensure that access to the inventory system was restricted to authorized personnel.
 
-**Enhancements:** The authentication system was strengthened with additional security measures, such as two-factor authentication (2FA), to further protect sensitive inventory data. We also improved the user interface for login and registration processes to enhance user experience.
+**Enhancements:** The authentication system was strengthened with additional security measures, such as two-factor authentication (2FA), to further protect sensitive inventory data. And also improved the user interface for login and registration processes to enhance user experience.
 
 **Benefit:** With these security enhancements, the inventory system is now better protected against unauthorized access, ensuring that sensitive data is secure and access is granted only to users with proper credential.
 
@@ -47,7 +47,7 @@ To address the milestone for the project, incorporating features identified from
 
 **Enhancements:** The registration flow was streamlined, and success messages were made more intuitive by relocating them to the bottom of the page. The login process was refined to ensure a smoother user experience with clearer navigation for new users.
 
-**Result:** The registration and login process is now more intuitive, encouraging new users to join with less friction and more clarity.
+**Result:** The registration and login process will be more intuitive, encouraging new users to join with less friction and more clarity.
 ![Registration Page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/2f522d1e-8934-461f-b27b-39bd894e9ad8)
 
 ![Login Page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0a2d0dc4-d0bc-4e95-ab05-6cf055bc1025)
@@ -80,12 +80,29 @@ _**Admin View**_
 ![Add sub department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/a89929bf-2c6e-4e28-82a5-19de0d5d0141)
 
 _**Employee View**_
+
 **Department**
 ![Department](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/e2a0a24b-0ab4-40fa-9733-5a03f73423f9)
 
 **Sub Department**
 ![SubDivision](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/ed065c79-3715-45d1-b7a1-22f70a09b8c2)
 
+
+**## Inventory Page**
+
+**Initial Feedback:** The inventory page lacked comprehensive filtering options, making it difficult for users to locate specific items efficiently.
+
+**Enhancements:** Comprehensive filtering options were added to the inventory page, alongside layout adjustments to accommodate these new filters without overwhelming the user interface.
+
+**Result:** With the introduction of effective filtering options and a cleaner layout, the inventory page now offers a more efficient and user-friendly experience for locating items.
+
+**Inventory Page - Admin**
+![View Inventory](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/08608772-8223-4ccc-8768-92fecbdf47a3)
+**Add Inventory Page - Admin**
+![Add Inventory](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/b1f7832a-c0b6-4f50-846d-780f5e3c3be3)
+
+**Inventory Page - Employee**
+![view inventory page](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/ca137631-b3b0-4622-a18d-199fa28a7e59)
 
 
 ## Overall Impact of Enhancements
