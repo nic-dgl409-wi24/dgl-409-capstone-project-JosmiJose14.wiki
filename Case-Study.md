@@ -21,7 +21,7 @@ UnityStock Hub aims to address a critical gap in the healthcare sector, particul
 
 ### Problem Statement:
 
-The primary challenge that UnityStock Hub addresses is the reliance on traditional, manual inventory management methods in nursing homes, which often involve cumbersome spreadsheet systems. These methods are time-consuming and highly prone to errors, resulting in critical stock shortages or excesses. Such inefficiencies ultimately impact the quality of patient care, as staff resources are diverted away from their primary caregiving roles to manage inventory inaccuracies.
+UnityStock Hub is diving into a challenge that's all too real in the world of nursing homes: a heavy reliance on the old-school, manual ways of managing all those necessary supplies, usually wrangled through unwieldy spreadsheets. These age-old methods aren't just slow; they're also prone to mistakes, leaving nursing homes in the lurch with either too much of something or, worse, not enough. This kind of operational chaos doesn't just waste time and resources; it hits where it hurts the most – affecting the quality of care that residents receive. Instead of dedicating their time and energy to caring for residents, healthcare staff are often stuck fixing these inventory mishaps. This situation shines a spotlight on the critical need for a change – a shift to a modern, automated inventory management system like UnityStock Hub. To smooth out these bumps in the road, minimize those pesky errors, and ensure that caregivers can get back to what's truly important – focusing on providing top-notch care to their residents.
 
 ### Project Scope and Timelines:
 
@@ -71,3 +71,11 @@ Implemented secure authentication mechanisms, with OAuth as a potential choice, 
 **Deployment:**
 
 Chose the AWS cPanel hosting solution, combining AWS's scalability and reliability with cPanel's ease of use, ensuring optimal application deployment and accessibility.
+
+# Minimum Viable Product(MVP)
+UnityStock Hub's MVP streamlines healthcare inventory management with essential features:
+
+* Administrative Control: Enables precise management of inventory, allowing additions, edits, and deletions.
+* Employee Access: Simplifies daily inventory tasks for staff, improving operational efficiency.
+* Google Sheets Integration: Offers real-time, familiar platform for easy inventory tracking.
+* Secure Login: Ensures inventory data is accessible only to authorized personnel, protecting sensitive information.
