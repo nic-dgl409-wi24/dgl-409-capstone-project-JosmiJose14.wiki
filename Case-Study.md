@@ -176,3 +176,35 @@ Inside React project, I carved out a server subfolder for our backend logic and 
 > node server.js
 
 This layered setup, combining Axios, Google Sheets, and React with a solid Node.js backend, forms the backbone of UnityStock Hub, ensuring it's not just a tool but a smooth, engaging experience for managing healthcare inventory.
+
+# Development Process
+The development process for UnityStock Hub was comprehensive, focusing on creating a robust user management system along with functional and secure inventory management capabilities. Here’s a breakdown of the development stages and the functionalities implemented:
+
+### User Management System:
+**User Registration & Login Page:**
+
+Developed a user-friendly interface for new users to register, requiring essential information like name, email, and password. Implemented backend logic to handle user registration, ensuring data validation and secure password storage using hashing.
+
+For login, created a secure authentication system that verifies user credentials against the database. Upon successful login, users are granted access to their dashboard, enhancing the app’s security and personalized user experience.
+
+**Logout Functionality:**
+
+Enabled a straightforward logout process, allowing users to securely exit their accounts. This included clearing the session or token stored on the client side to ensure no unauthorized access to the user’s session post-logout.
+
+
+**Department, Subdepartment, and Inventory Management:**
+
+Introduced a hierarchical structure for better organization of inventory items, allowing admins to add, edit, and delete departments and subdepartments as needed. This organization facilitates easier navigation and management of inventory items categorized under specific departments.
+
+Implemented CRUD (Create, Read, Update, Delete) operations for inventory items, enabling detailed management of each item, including name, quantity, department assignment, and other relevant details.
+
+**Search Functionality:**
+
+Integrated a search feature to quickly locate inventory items using keywords, significantly improving the efficiency of inventory management. This functionality utilizes indexing and querying techniques to fetch and display relevant search results in real-time.
+
+### Authorization & Access Control:
+
+**Landing Page & Access Control:**
+Designed an engaging landing page that serves as the entry point to the app, showcasing its features and benefits. Implemented access control mechanisms to ensure that only authenticated users, particularly employees, can edit inventory quantities and access certain areas of the website.
+
+Used role-based authorization to delineate access levels within the app, ensuring that users can only perform actions permitted by their role. For example, only authorized employees can edit the quantity of an inventory item, and personal profile information, enhancing the website's security and integrity.
