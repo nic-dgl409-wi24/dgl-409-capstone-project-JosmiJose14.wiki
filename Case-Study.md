@@ -79,3 +79,12 @@ UnityStock Hub's MVP streamlines healthcare inventory management with essential 
 * Employee Access: Simplifies daily inventory tasks for staff, improving operational efficiency.
 * Google Sheets Integration: Offers real-time, familiar platform for easy inventory tracking.
 * Secure Login: Ensures inventory data is accessible only to authorized personnel, protecting sensitive information.
+
+# Feedback Integration:
+
+The original idea behind UnityStock Hub was to create a robust database system specifically for managing healthcare supplies. Nevertheless, a thorough brainstorming process had a big impact on the project's eventual direction, which included spreadsheet integration. During this stage, team members were able to brainstorm in real-time and dynamically thanks to Jamboard. This led to a discussion about adding spreadsheet capability because spreadsheets are easily accessed and familiar to users.
+
+A pitch deck was created and presented, which served to further solidify this new direction. This exercise helped to clarify the project's objectives and unique value propositions and served as a crucial platform for gathering input. Insightful comments on UnityStock Hub's idea and its ability to integrate spreadsheets were received, which confirmed the importance of an understandable inventory management plan.
+The feedback from peer groups was crucial in improving UnityStock Hub. These workshops provided a critical viewpoint from other developers, designers, and possible end users, illuminating usability issues, technical difficulties, and areas for development. The decision to switch to incorporating spreadsheet functions in order to better ensure UnityStock Hub would satisfy user expectations was made in large part due to the helpful criticism received from these critiques.
+
+Through these iterative feedback processes, which included organised pitch deck exercises, participatory Jamboard sessions, and perceptive peer critiques, UnityStock Hub developed into a more approachable and user-focused solution. This strategy improved the system's usability and complied with the original objectives of effective inventory management, making UnityStock Hub a solution that is well-suited to the challenges of healthcare inventory management.
