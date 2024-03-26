@@ -91,10 +91,32 @@ The feedback from peer groups was crucial in improving UnityStock Hub. These wor
 Through these iterative feedback processes, which included organised pitch deck exercises, participatory Jamboard sessions, and perceptive peer critiques, UnityStock Hub developed into a more approachable and user-focused solution. This strategy improved the system's usability and complied with the original objectives of effective inventory management, making UnityStock Hub a solution that is well-suited to the challenges of healthcare inventory management.
 
 # Design Process
-In working on UnityStock Hub, I really focused on making sure the interface was super user-friendly and actually fun to use. Let me walk you through how I got there:
+Creating a user-centric design for UnityStock Hub involved a structured approach that emphasizes understanding the users, their needs, and their interactions with the app. Here’s a breakdown of the steps taken, from developing user personas to the creation of mockups:
 
-**Kicking Off with Wireframes:** Wireframes were basically my starting line. Imagine them as the app's bare bones, mapping out where everything goes and how people are going to navigate through it. This step was key to making sure everything made sense and users wouldn't get lost, laying down the essential groundwork for making the app easy to use.
+**Step 1: Create User Persona**
 
-**Jumping into Moodboards:** Then, I jumped headfirst into moodboards. This was where I got to play around and really capture the feel I wanted for the app with different images, color schemes, and fonts. It was all about setting the visual tone, making sure UnityStock Hub wouldn't just work well but would also look great and stay visually coherent. The moodboard was like my guiding star, keeping the app's design on track.
+Objective: Understand the target users, their needs, challenges, and goals.
 
-**Wrapping Up with Mockups:** With a clear plan for how the app should look and function, I moved on to creating mockups. This was the exciting part where UnityStock Hub started to look like a real app, with detailed, vibrant screens showing what users would actually see. These mockups were the first chance to see how the app's practicality would mesh with the aesthetic I'd been dreaming up.
+Process: Gathered data from surveys, and market research to create detailed personas representing the app's primary users. For UnityStock Hub, personas like "Alice, the Kitchen Manager" and "James, the Dietary Aide" were developed. These personas helped in pinpointing the specific features and functionalities that would address the users' pain points.
+
+**Step 2: Journey Map**
+Objective: Map out the user's interaction with UnityStock Hub from start to finish.
+
+Process: For each persona, a journey map was created to visualize the steps they take from recognizing a need (e.g., checking inventory levels) to fulfilling that need using the app. This helped in identifying key touchpoints, potential frustrations, and opportunities to enhance the user experience.
+
+**Step 3: Moodboard**
+Objective: Establish the visual direction and emotional tone of the app.
+
+Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the app's intended feel. The moodboard served as a visual inspiration for the app's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the app.
+
+**Step 4: Wireframe**
+Objective: Layout the basic structure and components of the app.
+
+Process: Based on the insights from the user personas and journey maps, wireframes were created to outline the app’s key screens and functionalities. This step focused on the placement of elements and the navigational flow, ensuring that the design was aligned with user needs and expectations outlined in the earlier steps.
+
+**Step 5: Mockup**
+Objective: Develop detailed, color representations of the app.
+
+Process: Building on the wireframes, mockups were created to bring the visual and interaction design of UnityStock Hub to life. This involved adding visual details, refining the UI elements according to the moodboard, and ensuring that the design was both appealing and functional. Mockups provided a realistic preview of how the app would look and feel, facilitating further user testing and feedback.
+
+Each step, from creating user personas to designing mockups, was instrumental in developing UnityStock Hub into a user-friendly, visually appealing, and effective inventory management solution for healthcare facilities. This process ensured that the app was not only built on a deep understanding of its users but also designed to meet their specific needs and preferences in a tangible way.
