@@ -230,3 +230,30 @@ Dependency Installation: Navigate to the application directory via SSH access pr
 
 Starting the Application: Start the application using a process manager like PM2 or by running nohup node server.js &. This command starts the server in the background, ensuring that the process continues to run even after the SSH session is terminated.
 > nohup node server.js
+
+# Testing Strategy
+The testing strategy for UnityStock Hub is meticulously crafted to ensure that both the user experience and the functional integrity of the application meet the highest standards. This multi-faceted approach is essential for identifying and rectifying any issues before the app goes live, ensuring its dependability and smooth operation. Here's an overview of the comprehensive testing strategy implemented:
+
+1. User Flow Testing
+
+Objective: To validate the intuitiveness and efficiency of the app’s navigation and task completion processes.
+
+Method: Peers and potential users are invited to execute predefined tasks within the app, simulating real-world usage. Their interactions are observed to identify any navigation difficulties or obstacles in completing tasks.
+
+2. Code and Security Validation
+ESLint Validation: To ensure code quality and adherence to best practices, ESLint is used to automatically identify and fix problems in the JavaScript codebase.
+
+3. Accessibility Testing
+
+Color Accessibility Test: Tools like WebAIM's Color Contrast Checker are utilized to ensure that the app's color scheme meets accessibility standards, ensuring usability for users with visual impairments.
+
+Comprehensive Accessibility Review: Additional accessibility tests are conducted to ensure compliance with WCAG (Web Content Accessibility Guidelines), covering aspects such as keyboard navigation and screen reader compatibility.
+
+4. Performance Evaluation
+Page Speed Test: Tools such as Google PageSpeed Insights are used to assess the loading times of the app's pages. Recommendations provided by these tools are implemented to optimize performance.
+
+5. Responsive Design Testing
+
+Objective: To ensure that UnityStock Hub offers a consistent and functional user experience across different devices and screen sizes.
+
+Method: The app is tested on a variety of devices, including smartphones, tablets, and desktop computers, using both emulators and physical devices. This testing phase helps in identifying any issues related to layout, navigation, or functionality that may arise due to different screen dimensions.
