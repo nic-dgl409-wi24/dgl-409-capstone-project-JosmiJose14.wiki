@@ -85,6 +85,16 @@ UnityStock Hub's MVP streamlines healthcare inventory management with essential 
 The original idea behind UnityStock Hub was to create a robust database system specifically for managing healthcare supplies. Nevertheless, a thorough brainstorming process had a big impact on the project's eventual direction, which included spreadsheet integration. During this stage, team members were able to brainstorm in real-time and dynamically thanks to Jamboard. This led to a discussion about adding spreadsheet capability because spreadsheets are easily accessed and familiar to users.
 
 A pitch deck was created and presented, which served to further solidify this new direction. This exercise helped to clarify the project's objectives and unique value propositions and served as a crucial platform for gathering input. Insightful comments on UnityStock Hub's idea and its ability to integrate spreadsheets were received, which confirmed the importance of an understandable inventory management plan.
+
 The feedback from peer groups was crucial in improving UnityStock Hub. These workshops provided a critical viewpoint from other developers, designers, and possible end users, illuminating usability issues, technical difficulties, and areas for development. The decision to switch to incorporating spreadsheet functions in order to better ensure UnityStock Hub would satisfy user expectations was made in large part due to the helpful criticism received from these critiques.
 
 Through these iterative feedback processes, which included organised pitch deck exercises, participatory Jamboard sessions, and perceptive peer critiques, UnityStock Hub developed into a more approachable and user-focused solution. This strategy improved the system's usability and complied with the original objectives of effective inventory management, making UnityStock Hub a solution that is well-suited to the challenges of healthcare inventory management.
+
+# Design Process
+In working on UnityStock Hub, I really focused on making sure the interface was super user-friendly and actually fun to use. Let me walk you through how I got there:
+
+**Kicking Off with Wireframes:** Wireframes were basically my starting line. Imagine them as the app's bare bones, mapping out where everything goes and how people are going to navigate through it. This step was key to making sure everything made sense and users wouldn't get lost, laying down the essential groundwork for making the app easy to use.
+
+**Jumping into Moodboards:** Then, I jumped headfirst into moodboards. This was where I got to play around and really capture the feel I wanted for the app with different images, color schemes, and fonts. It was all about setting the visual tone, making sure UnityStock Hub wouldn't just work well but would also look great and stay visually coherent. The moodboard was like my guiding star, keeping the app's design on track.
+
+**Wrapping Up with Mockups:** With a clear plan for how the app should look and function, I moved on to creating mockups. This was the exciting part where UnityStock Hub started to look like a real app, with detailed, vibrant screens showing what users would actually see. These mockups were the first chance to see how the app's practicality would mesh with the aesthetic I'd been dreaming up.
