@@ -91,39 +91,39 @@ The feedback from peer groups was crucial in improving UnityStock Hub. These wor
 Through these iterative feedback processes, which included organised pitch deck exercises, participatory Jamboard sessions, and perceptive peer critiques, UnityStock Hub developed into a more approachable and user-focused solution. This strategy improved the system's usability and complied with the original objectives of effective inventory management, making UnityStock Hub a solution that is well-suited to the challenges of healthcare inventory management.
 
 # Design Process
-Creating a user-centric design for UnityStock Hub involved a structured approach that emphasizes understanding the users, their needs, and their interactions with the app. Here’s a breakdown of the steps taken, from developing user personas to the creation of mockups:
+Creating a user-centric design for UnityStock Hub involved a structured approach that emphasizes understanding the users, their needs, and their interactions with the website. Here’s a breakdown of the steps taken, from developing user personas to the creation of mockups:
 
 **Step 1: Create User Personas**
 
 Objective: Understand the target users, their needs, challenges, and goals.
 
-Process: Gathered data from surveys, and market research to create detailed personas representing the app's primary users. For UnityStock Hub, personas like "Alice, the Kitchen Manager" and "James, the Dietary Aide" were developed. These personas helped in pinpointing the specific features and functionalities that would address the users' pain points.
+Process: Gathered data from surveys, and market research to create detailed personas representing the website primary users. For UnityStock Hub, personas like "Alice, the Kitchen Manager" and "James, the Dietary Aide" were developed. These personas helped in pinpointing the specific features and functionalities that would address the users' pain points.
 
 **Step 2: Journey Map**
 
 Objective: Map out the user's interaction with UnityStock Hub from start to finish.
 
-Process: For each persona, a journey map was created to visualize the steps they take from recognizing a need (e.g., checking inventory levels) to fulfilling that need using the app. This helped in identifying key touchpoints, potential frustrations, and opportunities to enhance the user experience.
+Process: For each persona, a journey map was created to visualize the steps they take from recognizing a need (e.g., checking inventory levels) to fulfilling that need using the website. This helped in identifying key touchpoints, potential frustrations, and opportunities to enhance the user experience.
 
 **Step 3: Moodboard**
 
-Objective: Establish the visual direction and emotional tone of the app.
+Objective: Establish the visual direction and emotional tone of the website.
 
-Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the app's intended feel. The moodboard served as a visual inspiration for the app's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the app.
+Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the website's intended feel. The moodboard served as a visual inspiration for the website's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the website.
 
 **Step 4: Wireframe**
 
-Objective: Layout the basic structure and components of the app.
+Objective: Layout the basic structure and components of the website.
 
-Process: Based on the insights from the user personas and journey maps, wireframes were created to outline the app’s key screens and functionalities. This step focused on the placement of elements and the navigational flow, ensuring that the design was aligned with user needs and expectations outlined in the earlier steps.
+Process: Based on the insights from the user personas and journey maps, wireframes were created to outline the website's key screens and functionalities. This step focused on the placement of elements and the navigational flow, ensuring that the design was aligned with user needs and expectations outlined in the earlier steps.
 
 **Step 5: Mockup**
 
-Objective: Develop detailed, color representations of the app.
+Objective: Develop detailed, color representations of the website.
 
-Process: Building on the wireframes, mockups were created to bring the visual and interaction design of UnityStock Hub to life. This involved adding visual details, refining the UI elements according to the moodboard, and ensuring that the design was both appealing and functional. Mockups provided a realistic preview of how the app would look and feel, facilitating further user testing and feedback.
+Process: Building on the wireframes, mockups were created to bring the visual and interaction design of UnityStock Hub to life. This involved adding visual details, refining the UI elements according to the moodboard, and ensuring that the design was both appealing and functional. Mockups provided a realistic preview of how the website would look and feel, facilitating further user testing and feedback.
 
-Each step, from creating user personas to designing mockups, was instrumental in developing UnityStock Hub into a user-friendly, visually appealing, and effective inventory management solution for healthcare facilities. This process ensured that the app was not only built on a deep understanding of its users but also designed to meet the specific needs and preferences in a tangible way.
+Each step, from creating user personas to designing mockups, was instrumental in developing UnityStock Hub into a user-friendly, visually appealing, and effective inventory management solution for healthcare facilities. This process ensured that the website was not only built on a deep understanding of its users but also designed to meet the specific needs and preferences in a tangible way.
 
 # Project Setup
 
@@ -132,7 +132,7 @@ To bring UnityStock Hub to life, I pieced together a technology stack designed f
 ### Project Foundation:
 
 * Axios: Selected for its prowess in API communication, Axios bridges the frontend and backend, ensuring smooth data exchanges.
-* Google Sheets: This acts as a dynamic, easily adaptable backend, managed through Node.js, providing a robust platform for our data needs.
+* Google Sheets: This acts as a dynamic, easily adaptable backend, managed through Node.js, providing a robust platform for the data needs.
 * React: Chosen for the frontend, React empowers us with a responsive, intuitive user interface, making every interaction a breeze.
 
 ### Detailed Setup Process:
@@ -159,7 +159,7 @@ This command set up package.json, a crucial step for managing the project's depe
 
 **Database Creation with PHPMyAdmin (Via MAMP):**
 1. MAMP Installation: After downloading and setting up MAMP, MySQL servers to get database environment ready.
-2. Accessing PHPMyAdmin: Through http://localhost/phpmyadmin, I accessed the PHPMyAdmin interface to start shaping our database.
+2. Accessing PHPMyAdmin: Through http://localhost/phpmyadmin, I accessed the PHPMyAdmin interface to start shaping the database.
 3. Database Creation: I created a new database for managing user data, using SQL queries and PHPMyAdmin’s tools to lay out the tables needed.
 
 **Integrating User Data with Google Sheets:**
@@ -172,7 +172,7 @@ With the backend ready to go, I scripted interactions between Node.js applicatio
 2. Starting the Frontend: Inside the unitystockhub directory, brought React app to life, serving it locally on localhost:3000.
 > npm start 
 3. Node.js Server Setup:
-Inside React project, I carved out a server subfolder for our backend logic and placed a server.js file there. By navigating to this folder and executing, server sprang into action, tying together the frontend and backend.
+Inside React project, I carved out a server subfolder for the backend logic and placed a server.js file there. By navigating to this folder and executing, server sprang into action, tying together the frontend and backend.
 > node server.js
 
 This layered setup, combining Axios, Google Sheets, and React with a solid Node.js backend, forms the backbone of UnityStock Hub, ensuring it's not just a tool but a smooth, engaging experience for managing healthcare inventory.
@@ -185,13 +185,13 @@ The development process for UnityStock Hub was comprehensive, focusing on creati
 
 Developed a user-friendly interface for new users to register, requiring essential information like name, email, and password. Implemented backend logic to handle user registration, ensuring data validation and secure password storage using hashing.
 
-For login, created a secure authentication system that verifies user credentials against the database. Upon successful login, users are granted access to their dashboard, enhancing the app’s security and personalized user experience.
+For login, created a secure authentication system that verifies user credentials against the database. Upon successful login, users are granted access to their dashboard, enhancing the website’s security and personalized user experience.
 
 **Logout Functionality:**
 
 Enabled a straightforward logout process, allowing users to securely exit their accounts. This included clearing the session or token stored on the client side to ensure no unauthorized access to the user’s session post-logout.
 
-
+### Inventory Management:
 **Department, Subdepartment, and Inventory Management:**
 
 Introduced a hierarchical structure for better organization of inventory items, allowing admins to add, edit, and delete departments and subdepartments as needed. This organization facilitates easier navigation and management of inventory items categorized under specific departments.
@@ -205,6 +205,28 @@ Integrated a search feature to quickly locate inventory items using keywords, si
 ### Authorization & Access Control:
 
 **Landing Page & Access Control:**
-Designed an engaging landing page that serves as the entry point to the app, showcasing its features and benefits. Implemented access control mechanisms to ensure that only authenticated users, particularly employees, can edit inventory quantities and access certain areas of the website.
+Designed an engaging landing page that serves as the entry point to the website, showcasing its features and benefits. Implemented access control mechanisms to ensure that only authenticated users, particularly employees, can edit inventory quantities and access certain areas of the website.
 
-Used role-based authorization to delineate access levels within the app, ensuring that users can only perform actions permitted by their role. For example, only authorized employees can edit the quantity of an inventory item, and personal profile information, enhancing the website's security and integrity.
+Used role-based authorization to delineate access levels within the website, ensuring that users can only perform actions permitted by their role. For example, only authorized employees can edit the quantity of an inventory item, and personal profile information, enhancing the website's security and integrity.
+
+# Deployement Process
+The deployment process of UnityStock Hub to a production environment, particularly to a cPanel hosting solution, involves a series of methodical steps designed to ensure a smooth transition.  Here's a breakdown of the steps involved:
+
+1. Preparation for Deployment
+
+Update Configuration: Begin by updating the application's configuration to reflect the production environment. This includes changing the base URL to the production domain and adding the homepage URL to the package.json file, ensuring the app points to the correct address once live.
+
+2. Database Importation
+Database Migration: Import the application's database to cPanel's databases. This step might involve exporting the database from a development environment and importing it into the corresponding database management system (MySQL) provided by cPanel.
+
+Update Database Configuration: Adjust the database configuration settings in the application to match the production database credentials, including the database name, username, and password.
+
+3. Application Deployment
+
+File Upload: Using cPanel's File Manager or an FTP client, upload the application files to the appropriate directory on your hosting account.
+
+Dependency Installation: Navigate to the application directory via SSH access provided by cPanel and to install all necessary dependencies for the Node.js application.
+> run npm install 
+
+Starting the Application: Start the application using a process manager like PM2 or by running nohup node server.js &. This command starts the server in the background, ensuring that the process continues to run even after the SSH session is terminated.
+> nohup node server.js
