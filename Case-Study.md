@@ -93,30 +93,86 @@ Through these iterative feedback processes, which included organised pitch deck 
 # Design Process
 Creating a user-centric design for UnityStock Hub involved a structured approach that emphasizes understanding the users, their needs, and their interactions with the app. Here’s a breakdown of the steps taken, from developing user personas to the creation of mockups:
 
-**Step 1: Create User Persona**
+**Step 1: Create User Personas**
 
 Objective: Understand the target users, their needs, challenges, and goals.
 
 Process: Gathered data from surveys, and market research to create detailed personas representing the app's primary users. For UnityStock Hub, personas like "Alice, the Kitchen Manager" and "James, the Dietary Aide" were developed. These personas helped in pinpointing the specific features and functionalities that would address the users' pain points.
 
 **Step 2: Journey Map**
+
 Objective: Map out the user's interaction with UnityStock Hub from start to finish.
 
 Process: For each persona, a journey map was created to visualize the steps they take from recognizing a need (e.g., checking inventory levels) to fulfilling that need using the app. This helped in identifying key touchpoints, potential frustrations, and opportunities to enhance the user experience.
 
 **Step 3: Moodboard**
+
 Objective: Establish the visual direction and emotional tone of the app.
 
 Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the app's intended feel. The moodboard served as a visual inspiration for the app's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the app.
 
 **Step 4: Wireframe**
+
 Objective: Layout the basic structure and components of the app.
 
 Process: Based on the insights from the user personas and journey maps, wireframes were created to outline the app’s key screens and functionalities. This step focused on the placement of elements and the navigational flow, ensuring that the design was aligned with user needs and expectations outlined in the earlier steps.
 
 **Step 5: Mockup**
+
 Objective: Develop detailed, color representations of the app.
 
 Process: Building on the wireframes, mockups were created to bring the visual and interaction design of UnityStock Hub to life. This involved adding visual details, refining the UI elements according to the moodboard, and ensuring that the design was both appealing and functional. Mockups provided a realistic preview of how the app would look and feel, facilitating further user testing and feedback.
 
-Each step, from creating user personas to designing mockups, was instrumental in developing UnityStock Hub into a user-friendly, visually appealing, and effective inventory management solution for healthcare facilities. This process ensured that the app was not only built on a deep understanding of its users but also designed to meet their specific needs and preferences in a tangible way.
+Each step, from creating user personas to designing mockups, was instrumental in developing UnityStock Hub into a user-friendly, visually appealing, and effective inventory management solution for healthcare facilities. This process ensured that the app was not only built on a deep understanding of its users but also designed to meet the specific needs and preferences in a tangible way.
+
+# Project Setup
+
+To bring UnityStock Hub to life, I pieced together a technology stack designed for seamless API communication, versatile backend capabilities, and a rich, interactive frontend. Here’s how everything comes together to create an exceptional user experience:
+
+### Project Foundation:
+
+* Axios: Selected for its prowess in API communication, Axios bridges the frontend and backend, ensuring smooth data exchanges.
+* Google Sheets: This acts as a dynamic, easily adaptable backend, managed through Node.js, providing a robust platform for our data needs.
+* React: Chosen for the frontend, React empowers us with a responsive, intuitive user interface, making every interaction a breeze.
+
+### Detailed Setup Process:
+
+**Google Sheets API Integration:**
+1. Enable the API: By heading to the Google Developers Console, I set up a new project and activated the Google Sheets API. Creating a service account and downloading its credentials as a JSON file was the next step.
+2. Install Google API Node.js Client: In the Node.js environment of the project, I ran:
+> npm install googleapis
+
+This installation allowed backend to communicate with Google Sheets seamlessly.
+
+Authentication: With the service account credentials in hand, I authenticated application to interact with Google's API, setting the stage for dynamic data handling.
+
+**Axios and Node.js Setup:**
+1. Node.js Installation: First, I ensured Node.js was installed. 
+2. Node Project Initialization: In the project directory, I executed:
+
+> npm init -y
+
+This command set up package.json, a crucial step for managing the project's dependencies.
+3. Axios Installation: To incorporate Axios for HTTP requests, I ran:
+
+> npm install axios
+
+**Database Creation with PHPMyAdmin (Via MAMP):**
+1. MAMP Installation: After downloading and setting up MAMP, MySQL servers to get database environment ready.
+2. Accessing PHPMyAdmin: Through http://localhost/phpmyadmin, I accessed the PHPMyAdmin interface to start shaping our database.
+3. Database Creation: I created a new database for managing user data, using SQL queries and PHPMyAdmin’s tools to lay out the tables needed.
+
+**Integrating User Data with Google Sheets:**
+With the backend ready to go, I scripted interactions between Node.js application and Google Sheets to sync user account details, ensuring data was always current and coherent.
+
+**Initializing the React Frontend:**
+
+1. React App Creation: Using the global command, I set up the UnityStock Hub frontend, naming it unitystockhub.
+> npm install -g create-react-app
+2. Starting the Frontend: Inside the unitystockhub directory, brought React app to life, serving it locally on localhost:3000.
+> npm start 
+3. Node.js Server Setup:
+Inside React project, I carved out a server subfolder for our backend logic and placed a server.js file there. By navigating to this folder and executing, server sprang into action, tying together the frontend and backend.
+> node server.js
+
+This layered setup, combining Axios, Google Sheets, and React with a solid Node.js backend, forms the backbone of UnityStock Hub, ensuring it's not just a tool but a smooth, engaging experience for managing healthcare inventory.
