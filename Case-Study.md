@@ -216,6 +216,7 @@ Integrated a search feature to quickly locate inventory items using keywords, si
 
 **Landing Page & Access Control:**
 Designed an engaging landing page that serves as the entry point to the website, showcasing its features and benefits. Implemented access control mechanisms to ensure that only authenticated users, particularly employees, can edit inventory quantities and access certain areas of the website.
+![Course Creator Laptop iphone mockup instagram post (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/b0b6790f-1e82-4a1f-81a9-3726146744f4)
 
 Used role-based authorization to delineate access levels within the website, ensuring that users can only perform actions permitted by their role. For example, only authorized employees can edit the quantity of an inventory item, and personal profile information, enhancing the website's security and integrity.
 
