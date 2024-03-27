@@ -1,7 +1,7 @@
 # Introduction
 
 UnityStock Hub is an innovative approach designed to explicitly address the specialised needs of healthcare and assisted living facilities, among other industries, in the cluttered field of inventory management. This case study walks readers through the conception, development, and introduction of UnityStock Hub, a platform that revolutionises stock management by fusing cutting-edge technology with real-world demands. It redefines inventory control with the help of React.js, Axios, and Google Sheets, and is based on the principles of connectivity, centralization, and simplicity. The investigation demonstrates how UnityStock Hub not only reduces inefficiencies and streamlines procedures, but also enables healthcare professionals to devote more time to patient care, the thing that counts most. Take part in the narrative of UnityStock Hub, a key player that is revolutionising inventory management globally.
-![mockup-1 (2)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/c63124f3-76e0-4989-9852-423c6d28bfb5)
+![mockup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/bb2caebb-0396-4b21-b9c6-ba0c7ec159d3)
 
 
 **Project Title:** UnityStock Hub: Revolutionizing Stock Management Across Industries
@@ -20,7 +20,9 @@ UnityStock Hub is an innovative approach designed to explicitly address the spec
 
 UnityStock Hub aims to address a critical gap in the healthcare sector, particularly within care homes, by modernizing their outdated and manual inventory management methods. These traditional processes are not only time-consuming but also error-prone, leading to significant stock management issues that detract from the primary focus on patient care.
 
-![logo](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6cccd195-505d-4840-a46d-d3e5cb5ad477)
+![logo](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/5d3e7fa4-4698-42c9-82cf-535c87e30ec6)
+![proposal (2)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/89f55df1-09ae-4915-97a9-313a69442b3d)
+
 
 ### Problem Statement:
 
@@ -54,7 +56,7 @@ UnityStock Hub is expected to significantly improve inventory management in care
 
 # Technical Stack 
 For the UnityStock Hub capstone project, the following technical stack was carefully chosen to ensure a streamlined, secure, and user-friendly inventory management system:
-![technology](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/9f41662a-ea66-46f3-bea9-acb5c5b8831f)
+![technolgy](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/7f227d78-63cb-40fe-9633-fbf159843d5b)
 
 **Frontend Development:**
 
