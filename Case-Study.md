@@ -1,6 +1,8 @@
 # Introduction
 
 UnityStock Hub is an innovative approach designed to explicitly address the specialised needs of healthcare and assisted living facilities, among other industries, in the cluttered field of inventory management. This case study walks readers through the conception, development, and introduction of UnityStock Hub, a platform that revolutionises stock management by fusing cutting-edge technology with real-world demands. It redefines inventory control with the help of React.js, Axios, and Google Sheets, and is based on the principles of connectivity, centralization, and simplicity. The investigation demonstrates how UnityStock Hub not only reduces inefficiencies and streamlines procedures, but also enables healthcare professionals to devote more time to patient care, the thing that counts most. Take part in the narrative of UnityStock Hub, a key player that is revolutionising inventory management globally.
+![mockup-1 (2)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/c63124f3-76e0-4989-9852-423c6d28bfb5)
+
 
 **Project Title:** UnityStock Hub: Revolutionizing Stock Management Across Industries
 
@@ -18,6 +20,7 @@ UnityStock Hub is an innovative approach designed to explicitly address the spec
 
 UnityStock Hub aims to address a critical gap in the healthcare sector, particularly within care homes, by modernizing their outdated and manual inventory management methods. These traditional processes are not only time-consuming but also error-prone, leading to significant stock management issues that detract from the primary focus on patient care.
 
+![logo](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6cccd195-505d-4840-a46d-d3e5cb5ad477)
 
 ### Problem Statement:
 
@@ -51,6 +54,7 @@ UnityStock Hub is expected to significantly improve inventory management in care
 
 # Technical Stack 
 For the UnityStock Hub capstone project, the following technical stack was carefully chosen to ensure a streamlined, secure, and user-friendly inventory management system:
+![technology](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/9f41662a-ea66-46f3-bea9-acb5c5b8831f)
 
 **Frontend Development:**
 
@@ -83,6 +87,8 @@ UnityStock Hub's MVP streamlines healthcare inventory management with essential 
 # Feedback Integration:
 
 The original idea behind UnityStock Hub was to create a robust database system specifically for managing healthcare supplies. Nevertheless, a thorough brainstorming process had a big impact on the project's eventual direction, which included spreadsheet integration. During this stage, team members were able to brainstorm in real-time and dynamically thanks to Jamboard. This led to a discussion about adding spreadsheet capability because spreadsheets are easily accessed and familiar to users.
+![Jamboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/e3477eee-a856-4558-8a42-c8988b8995cd)
+
 
 A pitch deck was created and presented, which served to further solidify this new direction. This exercise helped to clarify the project's objectives and unique value propositions and served as a crucial platform for gathering input. Insightful comments on UnityStock Hub's idea and its ability to integrate spreadsheets were received, which confirmed the importance of an understandable inventory management plan.
 
@@ -108,18 +114,21 @@ Process: For each persona, a journey map was created to visualize the steps they
 **Step 3: Moodboard**
 
 Objective: Establish the visual direction and emotional tone of the website.
+![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/a570d6fa-0430-477c-a6da-a8b3a9529e4e)
 
 Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the website's intended feel. The moodboard served as a visual inspiration for the website's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the website.
 
 **Step 4: Wireframe**
 
 Objective: Layout the basic structure and components of the website.
+![wireframes](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/8363fc68-357c-4a99-ae7e-9970bf709c43)
 
 Process: Based on the insights from the user personas and journey maps, wireframes were created to outline the website's key screens and functionalities. This step focused on the placement of elements and the navigational flow, ensuring that the design was aligned with user needs and expectations outlined in the earlier steps.
 
 **Step 5: Mockup**
 
 Objective: Develop detailed, color representations of the website.
+![mockups](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/132380b2-6290-4fa4-96f3-59350e6f01a7)
 
 Process: Building on the wireframes, mockups were created to bring the visual and interaction design of UnityStock Hub to life. This involved adding visual details, refining the UI elements according to the moodboard, and ensuring that the design was both appealing and functional. Mockups provided a realistic preview of how the website would look and feel, facilitating further user testing and feedback.
 
@@ -179,6 +188,7 @@ This layered setup, combining Axios, Google Sheets, and React with a solid Node.
 
 # Development Process
 The development process for UnityStock Hub was comprehensive, focusing on creating a robust user management system along with functional and secure inventory management capabilities. Here’s a breakdown of the development stages and the functionalities implemented:
+![code](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/9fe0323f-7fae-40af-925a-37b879fbf95a)
 
 ### User Management System:
 **User Registration & Login Page:**
@@ -233,7 +243,7 @@ Starting the Application: Start the application using a process manager like PM2
 
 # Testing Strategy
 The testing strategy for UnityStock Hub is meticulously crafted to ensure that both the user experience and the functional integrity of the application meet the highest standards. This multi-faceted approach is essential for identifying and rectifying any issues before the app goes live, ensuring its dependability and smooth operation. Here's an overview of the comprehensive testing strategy implemented:
-
+[testing validation image]
 1. User Flow Testing
 
 Objective: To validate the intuitiveness and efficiency of the app’s navigation and task completion processes.
