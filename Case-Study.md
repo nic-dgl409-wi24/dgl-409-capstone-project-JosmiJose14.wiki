@@ -268,3 +268,6 @@ Page Speed Test: Tools such as Google PageSpeed Insights are used to assess the 
 Objective: To ensure that UnityStock Hub offers a consistent and functional user experience across different devices and screen sizes.
 
 Method: The app is tested on a variety of devices, including smartphones, tablets, and desktop computers, using both emulators and physical devices. This testing phase helps in identifying any issues related to layout, navigation, or functionality that may arise due to different screen dimensions.
+
+# Conclusion 
+UnityStock Hub is a simple idea, to make life easier for those at the heart of healthcare. It's my answer to the tangled web of inventory management that care homes wrestle with daily. Born out of a project at North Island College, this platform is like a breath of fresh air in a space cluttered with outdated methods. With the help of React.js, Axios, and Google Sheets, I have turned what was once a chore into a seamless process. Now, instead of battling spreadsheets, healthcare staff can spend their precious time where it truly matters - caring for their residents. UnityStock Hub is more than just software, it's a commitment to simplify, centralize, and connect the dots in inventory management, making everyone's day just a little bit easier.
