@@ -83,6 +83,8 @@ Adding My Project Domain: The first step was setting up my project's domain. cPa
 * A detected JavaScript error, specifically "Uncaught ReferenceError: $ is not defined", points to a potential problem with jQuery or a similar dependency. Addressing this error is crucial for the site's overall functionality and user experience.
 
 ## 3. https://dgl223.jjose.imgd.ca/redesign/ - wordpress project
+![Clarity_Redesign_Dashboard_04-02-2024 11_13 AM](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/486af06a-4e9e-4075-bae5-abe6c402cb69)
+
 **Website Traffic Overview:**
 
 * In the past three days, the website recorded four sessions, indicating a relatively small audience engagement during this period.
@@ -123,6 +125,8 @@ Adding My Project Domain: The first step was setting up my project's domain. cPa
 * The absence of JavaScript errors is a positive sign of the site's technical health and operational stability.
 
 # Unitystock Hub - https://dgl409.jjose.imgd.ca/unitystockhub/
+![Clarity_unitystockhub_Dashboard_04-02-2024 11_20 AM](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/ad7f35fe-ae9e-4f51-898f-3f54ed387d75)
+
 **Website Usage Summary:**
 
 * In the last three days, there were 12 sessions on the site, pointing to a modest user base engaging with the platform.
