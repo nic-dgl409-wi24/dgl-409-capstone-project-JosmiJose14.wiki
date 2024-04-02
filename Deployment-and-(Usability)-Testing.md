@@ -121,5 +121,48 @@ Adding My Project Domain: The first step was setting up my project's domain. cPa
 
 * The exclusive use of Chrome for all sessions could imply a specific user demographic or the need for broader browser compatibility testing.
 * The absence of JavaScript errors is a positive sign of the site's technical health and operational stability.
+
 # Unitystock Hub - https://dgl409.jjose.imgd.ca/unitystockhub/
-#Iteration
+**Website Usage Summary:**
+
+* In the last three days, there were 12 sessions on the site, pointing to a modest user base engaging with the platform.
+* With an average of 14.33 pages viewed per session, there's evidence of either strong user engagement or a necessity for users to browse through multiple pages to locate desired information.
+* The scroll depth, at an impressive 87.09%, suggests that most users are willing to explore a large portion of the content available to them.
+
+**Engagement Analysis:**
+
+* The average session duration of 4.2 minutes indicates a considerable engagement level, with users likely taking their time to consume or interact with the content.
+* The split between new (58.33%) and returning users (41.67%) showcases a balance between attracting new visitors and retaining existing ones. The high engagement with 6 sessions, highlights notable individual interest.
+
+**User Experience Observations:**
+
+* The absence of rage clicks is a positive indicator, suggesting user interactions with the site are generally frustration-free.
+* However, with 25% of sessions experiencing dead clicks on elements perceived as interactive, there's a clear call for UX improvements.
+* Quick backs in 33.33% of the sessions may reflect unmet user expectations or content relevancy issues upon page visits.
+
+**Interactive Engagement:**
+
+* Events such as form submissions in 4 sessions and logins in another 4 indicate active user participation and a functional aspect of the site being utilized.
+
+**Traffic Sources and Performance Metrics:**
+
+* A majority of the traffic originating from a specific campaign or referrer ('dgj420.jjose.imgd.ca') suggests targeted user inflow.
+* The performance score of 74 out of 100 signals the need for enhancements to optimize user experience further.
+* The Largest Contentful Paint (LCP) at 1.3 seconds and a First Input Delay (FID) of 5ms indicate room for improvement in loading times and responsiveness.
+* A Cumulative Layout Shift (CLS) score of 0.65 highlights significant unexpected layout shifts, which could hinder the user experience.
+
+**Content and Technical Insights:**
+
+* Analyzing the most popular pages can provide insights into user preferences or highlight areas where the content may not be meeting user needs.
+* The predominant use of Chrome (83.33%) and some usage of Chrome Mobile (16.67%) underscores the importance of ensuring a seamless cross-browser experience.
+* The lack of JavaScript errors is commendable, reflecting well on the site's technical maintenance and stability.
+
+# Iteration
+**Resolve Login Errors:**
+
+* Troubleshoot the error message on the login page by checking the backend authentication service for bugs or errors.
+* Created clarity of error messages to help users troubleshoot login issues themselves.
+
+**Content Optimization:**
+
+* I have lowered the testimonial image from mb to kb.
