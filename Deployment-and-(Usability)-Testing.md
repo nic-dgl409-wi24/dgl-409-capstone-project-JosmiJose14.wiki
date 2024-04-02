@@ -15,8 +15,9 @@ Adding My Project Domain: The first step was setting up my project's domain. cPa
 
 # Three other class projects selected
 
-1. https://dgl203.jjose.imgd.ca/animation/ - css project
+## 1. https://dgl203.jjose.imgd.ca/animation/ - css project
 ![Clarity_Animation_Dashboard_04-02-2024 11_09 AM](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/2ff107cf-8fd1-4287-b8bc-8e2659ecab53)
+
 **Session and User Engagement:**
 
 * Over the last three days, there were four sessions, indicating a relatively small or newly launched website.
@@ -45,8 +46,80 @@ Adding My Project Domain: The first step was setting up my project's domain. cPa
 **Technical Stability:**
 
 * The lack of JavaScript errors is a positive indicator for the site's stability and smooth user experience.
-2. https://dgl233.jjose.imgd.ca/project-1/ - wordpress project
-3. https://dgl223.jjose.imgd.ca/redesign/ - wordpress project
+## 2. https://dgl233.jjose.imgd.ca/project-1/ - wordpress project
 
+![Clarity_Project1_Dashboard_04-02-2024 11_11 AM](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/7f5f0dc9-9897-4c5f-823d-30b828097296)
+
+**Session Overview:**
+
+* Over the past three days, there were four sessions, indicating either a newly launched site or one with a currently small user base.
+* The site records an average of 2.25 pages per session, suggesting limited engagement, possibly due to insufficient content or relevance to the users' interests.
+
+**User Engagement Details:**
+
+* Users demonstrate a willingness to explore content with an average scroll depth of 75.89%, indicating engagement with page content.
+* However, the average active session duration is short at 47 seconds, hinting at a lack of deep engagement or potentially abrupt session endings.
+
+**User Interaction Insights:**
+
+* The absence of rage clicks is a positive sign, showing little to no user frustration.
+* A 25% dead click rate in one session points to expectations of interactivity where there is none, highlighting a possible area for UX improvement.
+* A quick back rate of 25% suggests that users might not find what they're looking for immediately, leading them to backtrack.
+
+**User Activities:**
+
+* A single "Submit form" event was recorded, indicating at least some interaction with site forms.
+* All site traffic originated from a single referrer, implying targeted referral or a specific promotional campaign.
+
+**Website Performance Evaluation:**
+
+* The site's performance score of 68 out of 100 indicates a need for optimization, particularly with a Largest Contentful Paint (LCP) time of 2.7 seconds, which is considered poor.
+* The First Input Delay (FID) shows good responsiveness at 3ms.
+* The Cumulative Layout Shift (CLS) score is excellent at 0.011, suggesting stable visual page content.
+
+**Content and Technical Analysis:**
+
+* The page "/project1/result" emerges as the most frequented, along with other subpages under "/project1", suggesting these areas are of primary user interest.
+* A detected JavaScript error, specifically "Uncaught ReferenceError: $ is not defined", points to a potential problem with jQuery or a similar dependency. Addressing this error is crucial for the site's overall functionality and user experience.
+
+## 3. https://dgl223.jjose.imgd.ca/redesign/ - wordpress project
+**Website Traffic Overview:**
+
+* In the past three days, the website recorded four sessions, indicating a relatively small audience engagement during this period.
+
+**User Navigation Patterns:**
+
+* Users on average accessed 7.75 pages per session, showing a tendency to browse through the site extensively, perhaps in search of specific details or due to interest in multiple topics.
+* A scroll depth of 63.61% across pages signifies a decent level of content engagement, with users willing to scroll through the majority of the content presented.
+
+**Engagement Duration:**
+
+* The average time spent per session is about 1.1 minutes, suggesting quick interactions with the content across several pages without spending much time on individual pages.
+
+**User Experience Indicators:**
+
+* A significant occurrence of dead clicks in 50% of the sessions may point to user confusion over non-functional UI elements.
+* A similar rate of quick backs suggests users often navigate away from pages swiftly, possibly because the content does not meet their expectations.
+
+**Interactions and Conversions:**
+
+* There have been multiple instances (3 sessions) where users initiated a "Contact Us" action, showing a desire to communicate directly, likely for further information or assistance.
+* Form submissions were noted in one session, indicating some level of active engagement or interest.
+
+**Traffic Sources and Performance:**
+
+* Traffic predominantly comes from 'dgj223.jjose.imgd.ca,' hinting at a primary source of visitors.
+* The website boasts a high performance score of 96 out of 100, reflecting well on its speed and user interface.
+* The Largest Contentful Paint (LCP) at 2 seconds, though within an acceptable range, suggests room for improvement in loading the main content more swiftly.
+* Excellent metrics in First Input Delay (FID) at 1ms and Cumulative Layout Shift (CLS) at 0.019 indicate responsive interaction and stable visual layout.
+
+**Content Engagement:**
+
+* Pages under '/redesign/' are the most frequented, suggesting particular interest in newly designed sections of the site.
+
+**Technical Aspects and Browser Usage:**
+
+* The exclusive use of Chrome for all sessions could imply a specific user demographic or the need for broader browser compatibility testing.
+* The absence of JavaScript errors is a positive sign of the site's technical health and operational stability.
 # Unitystock Hub - https://dgl409.jjose.imgd.ca/unitystockhub/
 #Iteration
