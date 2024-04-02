@@ -16,6 +16,35 @@ Adding My Project Domain: The first step was setting up my project's domain. cPa
 # Three other class projects selected
 
 1. https://dgl203.jjose.imgd.ca/animation/ - css project
+![Clarity_Animation_Dashboard_04-02-2024 11_09 AM](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/2ff107cf-8fd1-4287-b8bc-8e2659ecab53)
+**Session and User Engagement:**
+
+* Over the last three days, there were four sessions, indicating a relatively small or newly launched website.
+* The average of 14.25 pages viewed per session is impressive, showing significant user exploration on the site.
+* With an average scroll depth of 64.12%, it seems most users are engaged, scrolling through a considerable portion of content.
+
+**User Interaction:**
+
+* The average active time on site is 3.9 minutes, suggesting users are spending a meaningful amount of time engaging with the content.
+* The absence of rage clicks is a good sign, indicating users do not experience significant frustration.
+* However, a 75% rate of dead clicks across three sessions raises concerns about potential user experience issues, with users possibly clicking on non-interactive elements.
+* A similar 75% quick back rate points to users potentially not finding what they expected and quickly leaving pages.
+
+**User Activities:**
+
+* Engagement with the site's call-to-action elements is evident from the "Contact us" and "Submit form" events, indicating some level of user interaction.
+* Most traffic originates from a specific source, suggesting focused referral traffic.
+
+**Website Performance:**
+
+* A performance score of 99 out of 100 highlights excellent site optimization for speed and interaction.
+* The site's quick loading of the largest content (LCP at 0.36s) and responsiveness to user inputs (FID at 1ms) are exceptional.
+* The low cumulative layout shift (CLS at 0.017s) ensures a stable and pleasant user experience without unexpected content shifts.
+* Popular pages such as "/animation" and "/animation/home" reveal key areas of user interest.
+
+**Technical Stability:**
+
+* The lack of JavaScript errors is a positive indicator for the site's stability and smooth user experience.
 2. https://dgl233.jjose.imgd.ca/project-1/ - wordpress project
 3. https://dgl223.jjose.imgd.ca/redesign/ - wordpress project
 
