@@ -20,9 +20,7 @@ UnityStock Hub is an innovative approach designed to explicitly address the spec
 
 UnityStock Hub aims to address a critical gap in the healthcare sector, particularly within care homes, by modernizing their outdated and manual inventory management methods. These traditional processes are not only time-consuming but also error-prone, leading to significant stock management issues that detract from the primary focus on patient care.
 
-![logo](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/5d3e7fa4-4698-42c9-82cf-535c87e30ec6)
-![proposal (2)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/89f55df1-09ae-4915-97a9-313a69442b3d)
-
+![logo and project proposal](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/5d988ffa-5ea5-42bd-8dad-e816b7456523)
 
 ### Problem Statement:
 
@@ -35,6 +33,7 @@ The UnityStock Hub project is planned over a four-month period, delineated into 
 1. **Initial Planning and Market Research:** Establishing the project's foundation through thorough market analysis and defining its scope.
 2. **MVP Development:** Focusing on delivering essential inventory management features, such as basic inventory management functionalities, real-time integration with Google Sheets for backend data management, and robust user authentication mechanisms.
 3. **Testing and Refinement Phase:** To ensure the application's reliability and user-friendliness before its full-scale deployment.
+![Typography and sitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/e739c766-5c94-4822-a480-6abf3467a5f8)
 
 ### Goals:
 
@@ -104,6 +103,7 @@ Creating a user-centric design for UnityStock Hub involved a structured approach
 **Step 1: Create User Personas**
 
 Objective: Understand the target users, their needs, challenges, and goals.
+![userpersona](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/ae0acacb-43e8-48bb-bf2c-0c4f5966109b)
 
 Process: Gathered data from surveys, and market research to create detailed personas representing the website primary users. For UnityStock Hub, personas like "Alice, the Kitchen Manager" and "James, the Dietary Aide" were developed. These personas helped in pinpointing the specific features and functionalities that would address the users' pain points.
 
@@ -116,7 +116,7 @@ Process: For each persona, a journey map was created to visualize the steps they
 **Step 3: Moodboard**
 
 Objective: Establish the visual direction and emotional tone of the website.
-![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/a570d6fa-0430-477c-a6da-a8b3a9529e4e)
+![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/d02bf4b9-ec22-4b31-964b-db0651492412)
 
 Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the website's intended feel. The moodboard served as a visual inspiration for the website's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the website.
 
@@ -218,7 +218,7 @@ Integrated a search feature to quickly locate inventory items using keywords, si
 
 **Landing Page & Access Control:**
 Designed an engaging landing page that serves as the entry point to the website, showcasing its features and benefits. Implemented access control mechanisms to ensure that only authenticated users, particularly employees, can edit inventory quantities and access certain areas of the website.
-![Course Creator Laptop iphone mockup instagram post (1)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/b0b6790f-1e82-4a1f-81a9-3726146744f4)
+![mockup](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/dac896af-b559-41d6-b338-e99b0cc2e14c)
 
 Used role-based authorization to delineate access levels within the website, ensuring that users can only perform actions permitted by their role. For example, only authorized employees can edit the quantity of an inventory item, and personal profile information, enhancing the website's security and integrity.
 
@@ -246,7 +246,6 @@ Starting the Application: Start the application using a process manager like PM2
 
 # Testing Strategy
 The testing strategy for UnityStock Hub is meticulously crafted to ensure that both the user experience and the functional integrity of the application meet the highest standards. This multi-faceted approach is essential for identifying and rectifying any issues before the app goes live, ensuring its dependability and smooth operation. Here's an overview of the comprehensive testing strategy implemented:
-[testing validation image]
 1. User Flow Testing
 
 Objective: To validate the intuitiveness and efficiency of the app’s navigation and task completion processes.
@@ -257,13 +256,17 @@ Method: Peers and potential users are invited to execute predefined tasks within
 ESLint Validation: To ensure code quality and adherence to best practices, ESLint is used to automatically identify and fix problems in the JavaScript codebase.
 
 3. Accessibility Testing
+![accessibilty](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/68612acf-be0c-4bc8-a4cd-3695b7e40732)
 
 Color Accessibility Test: Tools like WebAIM's Color Contrast Checker are utilized to ensure that the app's color scheme meets accessibility standards, ensuring usability for users with visual impairments.
 
 Comprehensive Accessibility Review: Additional accessibility tests are conducted to ensure compliance with WCAG (Web Content Accessibility Guidelines), covering aspects such as keyboard navigation and screen reader compatibility.
 
 4. Performance Evaluation
-Page Speed Test: Tools such as Google PageSpeed Insights are used to assess the loading times of the app's pages. Recommendations provided by these tools are implemented to optimize performance.
+![Recordings](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/733399a9-34e2-47af-aa8b-7eb13bd73624)
+
+Performance evaluation through Clarity heatmaps showcases popular sections like the Login button while also revealing underused areas needing design improvements. Session recordings provide insight into user navigation, identifying friction points and areas for a more intuitive user experience.
+![heatmaps](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0caa9e45-3833-4f0b-8394-93486212d484)
 
 5. Responsive Design Testing
 
