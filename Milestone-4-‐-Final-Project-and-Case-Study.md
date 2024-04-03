@@ -1,5 +1,3 @@
-# Milestone 4: Final Project and Case Study
-
 ## Sitemap and Layout and Navigation:
 
 ![Typography and sitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/50988dea-0291-418d-82d4-7dd55ed5df66)
@@ -68,10 +66,49 @@ For UnityStock Hub, using these contrast ratios means everyone, including people
 ## Error handling
 Incorporating error handling, UnityStock Hub has introduced success and failure notifications, likely using try-catch blocks in their code. This means when users interact with the site like logging in, registering, or updating information, if something goes wrong, the site catches the error and informs the user with a clear message. And if all goes well, it confirms with a success message.
 
-# Design consistency
+## Design consistency
+
 For design consistency, UnityStock Hub has implemented uniform colors, typography, and button styles across all pages. By doing so, users get a seamless experience, with no jarring changes in design as they navigate different parts of the site. This approach not only strengthens the brand's identity but also makes the interface more intuitive. If a user sees a familiar button design, they'll instantly know it's clickable. And with consistency in messaging, users receive reliable feedback, whether they've completed an action successfully or need to correct an error.
 
+## User Experience and Site Performance Insights
+This report synthesizes the analytics derived from Microsoft Clarity to assess how users interact with UnityStock Hub. Insights reveal a high interaction rate with the Login interface, whereas the 'Get Started' feature is underutilized, prompting a potential reevaluation of its user engagement strategy.
+![Clarity_unitystockhub_Dashboard_04-02-2024 07_39 PM](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/34b21d99-de9e-4567-8529-754050b73465)
 
+**User Interaction Insights:**
+
+* **Heatmap Observations:** User activity is predominantly concentrated at the top of the webpage, suggesting a strategic reorganization of content to optimize user engagement.
+![clarity_heatmaps](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/3cae6dad-95cb-4337-8142-4d7497a50d85)
+
+*** Non-Interactive Clicks: **User interactions with non-functional elements have been identified, indicating areas for UI/UX enhancements.
+
+**User Navigation and Behavior:**
+
+* **Navigation Efficiency:** The intuitiveness of the inventory and profile navigation is affirmed by user behavior patterns.
+
+* **Login Process:** Challenges identified in the login process warrant a revision of error messaging to streamline user access.
+
+**Technical Performance and Design Uniformity:**
+![clarity_recordings](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/cf601489-4c88-43af-8b27-02d854f54bc4)
+
+* **Site Performance Metrics:** Load times and visual stability are compliant with optimal performance metrics, although there's always room for improvement.
+
+* **Consistent Aesthetic:** A coherent design system across the platform is evidenced, bolstering the overall user experience.
+
+**Error Management and User Communication:**
+
+* **Feedback Mechanism:** Implementation of prompt feedback through success and failure notifications enhances user interaction transparency.
+
+* **Robust Error Handling:** The development includes comprehensive mechanisms to gracefully handle user-induced errors.
+
+**User-Centric Enhancement Strategies:**
+
+**User Feedback Integration:** Leveraging feedback from user testing sessions provides pivotal insights for UI refinement.
+
+**Actionable Recommendations:**
+
+* Elevate the appeal of the 'Get Started' button to catalyze user conversion.
+* Refine error messaging within the login and sign-up interface to minimize user frustration.
+* Continuously incorporate user feedback to drive iterative design improvements
 
 
 
