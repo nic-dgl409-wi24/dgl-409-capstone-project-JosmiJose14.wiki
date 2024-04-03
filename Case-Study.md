@@ -116,7 +116,7 @@ Process: For each persona, a journey map was created to visualize the steps they
 **Step 3: Moodboard**
 
 Objective: Establish the visual direction and emotional tone of the website.
-![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/d02bf4b9-ec22-4b31-964b-db0651492412)
+![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/763bea0e-0311-4704-ac6a-3f61ac9fcff8)
 
 Process: Compiled images, color schemes, typography, and interface elements that align with the personas' preferences and the website's intended feel. The moodboard served as a visual inspiration for the website's design, ensuring that the aesthetic choices would resonate with the users and enhance the usability of the website.
 
