@@ -12,7 +12,7 @@ The sitemap shows a straightforward structure for the website:
 * Logout: Ensures users can securely exit their session.
 
 ## Layout and Navigation
-**Homepage **
+**Homepage**
 *  The homepage effectively uses a 'Get Started' button that is prominently displayed and easy to locate. 
 
 **Login page**
