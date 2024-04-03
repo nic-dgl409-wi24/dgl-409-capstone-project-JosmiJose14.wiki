@@ -4,7 +4,7 @@
 
 ![Typography and sitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/50988dea-0291-418d-82d4-7dd55ed5df66)
 
-**Sitemap:**
+### Sitemap:
 The sitemap shows a straightforward structure for the website:
 
 * Home: The starting point for users, should have clear navigation to all other pages.
@@ -12,10 +12,6 @@ The sitemap shows a straightforward structure for the website:
 * Departments/Inventories: Subsequent functional pages that users can navigate to after logging in. It’s crucial these are organized logically and can be navigated with ease.
 * Profile: A personal area for users to manage their account settings, indicating a user-centric design approach.
 * Logout: Ensures users can securely exit their session.
-
-**Typography**
-* Fonts: The heading and body text is in a font that is easy to read and web-friendly. C
-* Consistency: Maintained consistent use of typography across the website to help with brand identity and user familiarity.
 
 ## Layout and Navigation
 **Homepage **
@@ -49,3 +45,22 @@ The sitemap shows a straightforward structure for the website:
 * The page includes large, clear visuals of products, aiding in their quick identification and making the inventory management process more efficient.
 
 Overall, the website demonstrates responsiveness across different devices, ensuring a seamless user experience. Additionally, the implementation of success and failure messages offers real-time feedback to users, an essential feature for an interactive and effective website.
+
+## Visual Design
+
+* UnityStock Hub’s design uses a neat grid that keeps everything in order, making it easier to look at and use, especially when viewing on different screens.
+
+* The colors are chosen not just to look good but to be easy on the eyes for everyone, including those who might have trouble seeing certain shades. The goal is to make important buttons and messages stand out clearly.
+
+* The fonts and how the text looks on the website are picked so that they’re easy to read and make sense of quickly, with bigger titles and smaller regular text.
+
+* Lastly, the little symbols or icons on UnityStock Hub are there to guide you without having to read a bunch of instructions. They are simple and should make sense to most people right away, helping everyone find their way around the website with ease.
+
+## Accessibility
+![accessibilty](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/efc0be05-dc5d-40e3-a9e5-6967287d23f0)
+
+On the left, there's dark grey text on a pale blue background. This combo scores a 7.1:1 contrast ratio, making it easy to read for those with less than perfect vision, since it meets the required web accessibility guidelines.
+
+On the right, the same grey text sits on a pure white background, bumping the contrast up to 10.23:1. This is even better for reading clarity and also ticks off the accessibility checklist.
+
+For UnityStock Hub, using these contrast ratios means everyone, including people with visual impairments, can read their site easily. It's a smart move that makes the site more user-friendly and reaches more people.
