@@ -271,6 +271,7 @@ Performance evaluation through Clarity heatmaps showcases popular sections like 
 5. Responsive Design Testing
 
 Objective: To ensure that UnityStock Hub offers a consistent and functional user experience across different devices and screen sizes.
+![mockup-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6711494e-6b9d-497f-b1b0-9da28de7ff92)
 
 Method: The app is tested on a variety of devices, including smartphones, tablets, and desktop computers, using both emulators and physical devices. This testing phase helps in identifying any issues related to layout, navigation, or functionality that may arise due to different screen dimensions.
 
