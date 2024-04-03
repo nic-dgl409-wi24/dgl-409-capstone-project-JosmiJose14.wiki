@@ -64,3 +64,16 @@ On the left, there's dark grey text on a pale blue background. This combo scores
 On the right, the same grey text sits on a pure white background, bumping the contrast up to 10.23:1. This is even better for reading clarity and also ticks off the accessibility checklist.
 
 For UnityStock Hub, using these contrast ratios means everyone, including people with visual impairments, can read their site easily. It's a smart move that makes the site more user-friendly and reaches more people.
+
+## Error handling
+Incorporating error handling, UnityStock Hub has introduced success and failure notifications, likely using try-catch blocks in their code. This means when users interact with the site like logging in, registering, or updating information, if something goes wrong, the site catches the error and informs the user with a clear message. And if all goes well, it confirms with a success message.
+
+# Design consistency
+For design consistency, UnityStock Hub has implemented uniform colors, typography, and button styles across all pages. By doing so, users get a seamless experience, with no jarring changes in design as they navigate different parts of the site. This approach not only strengthens the brand's identity but also makes the interface more intuitive. If a user sees a familiar button design, they'll instantly know it's clickable. And with consistency in messaging, users receive reliable feedback, whether they've completed an action successfully or need to correct an error.
+
+
+
+
+
+
+
