@@ -1,3 +1,42 @@
+## Features
+
+**User Registration Process:**
+The registration module presents a user-friendly interface, prompting new users to enter essential information and select their designated role within the system, fostering an inclusive environment from the outset.
+
+**Login Mechanism:**
+Re-entry for returning users is facilitated through a simple, secure login portal, which is the gateway to personalized user experiences within UnityStock Hub.
+
+**Home Navigation:**
+The home page serves as a central hub, guiding users to various segments of the platform, including departmental resources and inventory management, with minimal navigation required.
+
+**Administrator Functionalities:**
+
+1. Department and Sub-Department functionality:
+Administrators have the ability to oversee and refine the structural hierarchy of the platform, ensuring a clear organizational layout.
+
+2. Profile Management:
+Administrators are afforded the capability to keep their profiles up-to-date with ease, reflecting any significant changes in their professional details.
+
+3. Inventory Supervision and Modification:
+The inventory management feature empowers administrators with the tools to meticulously monitor and modify inventory data, aligning it with current metrics.
+
+4. Secure Logout:
+The platform ensures a secure exit strategy for administrators, emphasizing data security and user privacy.
+
+**Employee Interactions:**
+
+1. Inventory Inquiry:
+Employees have direct access to search through the inventory database, allowing for efficient operational management.
+
+2. Inventory Update Accessibility:
+The system permits employees to input updates to inventory, subject to administrative approval, thus maintaining data integrity.
+
+3. Profile Management:
+Employees have the autonomy to update their profiles, ensuring accurate personal representation within the system.
+
+4. Logout:
+A straightforward logout feature reinforces security protocols, maintaining the sanctity of the user session.
+
 ## Sitemap and Layout and Navigation:
 
 ![Typography and sitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/50988dea-0291-418d-82d4-7dd55ed5df66)
@@ -79,7 +118,7 @@ This report synthesizes the analytics derived from Microsoft Clarity to assess h
 * **Heatmap Observations:** User activity is predominantly concentrated at the top of the webpage, suggesting a strategic reorganization of content to optimize user engagement.
 ![clarity_heatmaps](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/3cae6dad-95cb-4337-8142-4d7497a50d85)
 
-*** Non-Interactive Clicks: **User interactions with non-functional elements have been identified, indicating areas for UI/UX enhancements.
+*** Non-Interactive Clicks:** User interactions with non-functional elements have been identified, indicating areas for UI/UX enhancements.
 
 **User Navigation and Behavior:**
 
