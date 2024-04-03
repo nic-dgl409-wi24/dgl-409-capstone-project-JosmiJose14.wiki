@@ -39,7 +39,7 @@ A straightforward logout feature reinforces security protocols, maintaining the 
 
 ## Sitemap and Layout and Navigation:
 
-![Typography and sitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/50988dea-0291-418d-82d4-7dd55ed5df66)
+![Typography and sitemap](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/7b5efc67-be46-4bc6-b6ba-fc06f416f74d)
 
 ### Sitemap:
 The sitemap shows a straightforward structure for the website:
