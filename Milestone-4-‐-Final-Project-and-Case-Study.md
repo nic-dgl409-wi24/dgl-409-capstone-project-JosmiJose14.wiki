@@ -29,7 +29,7 @@ The platform ensures a secure exit strategy for administrators, emphasizing data
 Employees have direct access to search through the inventory database, allowing for efficient operational management.
 
 2. Inventory Update Accessibility:
-The system permits employees to input updates to inventory, subject to administrative approval, thus maintaining data integrity.
+The system permits employees to input updates to inventory.
 
 3. Profile Management:
 Employees have the autonomy to update their profiles, ensuring accurate personal representation within the system.
