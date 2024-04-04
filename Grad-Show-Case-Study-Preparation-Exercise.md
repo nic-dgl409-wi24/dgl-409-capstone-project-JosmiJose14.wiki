@@ -1,0 +1,5 @@
+# Biography
+
+I have been engaged in the full-stack development field for more than seven years, honing my skills in ASP.NET, C#, MySQL, and adding a touch of React.js to the mix. I'm rapidly honing my skills in creating user-friendly designs and keeping up with technological advancements as I approach the completion of my Postgraduate Diploma in Digital Design and Development. Away from the keyboard, I'm a passionate adventurer and traveler at heart, ever willing to discover new locations and embrace novel experiences. This interest pushes me to continuously look for chances for both professional and personal improvement, in addition to sharpening my thinking and boosting my confidence.
+![Untitled design](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/989ce773-090a-4f8e-9d14-d7c24e264758)
+[Linkedin -Josmi Jose](www.linkedin.com/in/josmi-jose-100)
