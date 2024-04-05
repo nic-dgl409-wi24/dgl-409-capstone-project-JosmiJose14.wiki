@@ -12,7 +12,7 @@ UnityStock Hub is a new tool that's changing the game for places like hospitals 
 
 A deep dive into UnityStock Hub shows just how much it's shaking things up by cutting down on hassle and making things run smoother. It's not just about having the latest tech; it's about making real improvements where they're needed most. This story is all about making sure healthcare workers can spend their time on what really matters: looking after their patients, thanks to some smart inventory solutions.
 
-#Process
+# Process
 
 ## Planning and Project Proposal
 
@@ -42,3 +42,16 @@ Through iterative feedback from peer groups, which included pitch deck presentat
 ![technology](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/99231425-b177-479c-84f6-97eae4ff8dc7)
 
 Additionally, I integrated a MySQL database for secure user data management, ensuring that all user information was handled safely within the system. For user authentication, secure mechanisms were implemented, considering OAuth for its robustness in protecting sensitive data and providing role-based access. The deployment was done on AWS cPanel hosting, chosen for its scalability, reliability, and user-friendly interface, guaranteeing the application was accessible and performed optimally.
+
+## Design Process
+Designing UnityStock Hub was a journey focused on deeply understanding our users and crafting an interface that met their needs seamlessly. Initially, I created user personas, such as "Alice, the Kitchen Manager" and "James, the Dietary Aide," using insights from surveys and market research. These personas guided me in pinpointing essential features and functionalities to address their challenges and goals.
+![user-persona](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/8730a465-89da-4f36-ab48-d85aec405273)
+
+Following this, I developed journey maps for each persona, tracing their interactions with UnityStock Hub from the initial recognition of a need, like checking inventory levels, to fulfilling that need through the platform. This step was crucial for identifying key touchpoints and areas for enhancing user experience.
+![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0f34c9ec-2865-4c13-8306-80bb3d441889)
+To establish the website's visual direction, I compiled a moodboard with images, color schemes, and typography that matched our users' preferences and aimed to evoke the desired emotional tone. This moodboard served as the foundation for the website's design aesthetics.
+
+
+Then, I moved on to wireframing, laying out the basic structure and components of UnityStock Hub. This phase focused on element placement and navigational flow, ensuring the design met the user needs identified earlier.
+
+Finally, I created detailed mockups, adding color and refining UI elements to bring the design to life, based on the moodboard and wireframes. These mockups offered a realistic preview of the website's look and feel, ready for user testing and feedback. Each step, from persona creation to mockup design, was pivotal in shaping UnityStock Hub into a user-centric, visually appealing, and effective inventory management tool for healthcare facilities.
