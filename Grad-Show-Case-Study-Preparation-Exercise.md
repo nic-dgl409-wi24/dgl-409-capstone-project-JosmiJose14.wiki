@@ -59,3 +59,43 @@ Then, I moved on to wireframing, laying out the basic structure and components o
 ![mockup-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/eebd3a05-31d2-448f-8d0d-109b6fada3a8)
 
 Finally, I created detailed mockups, adding color and refining UI elements to bring the design to life, based on the moodboard and wireframes. These mockups offered a realistic preview of the website's look and feel, ready for user testing and feedback. Each step, from persona creation to mockup design, was pivotal in shaping UnityStock Hub into a user-centric, visually appealing, and effective inventory management tool for healthcare facilities.
+
+### Project Setup
+To create UnityStock Hub, I assembled a tech stack that ensured seamless communication between the frontend and backend, coupled with an interactive user interface for an exceptional user experience. Here’s a rundown of how I brought everything together:
+
+**Google Sheets API Integration:** First, I activated the Google Sheets API through the Google Developers Console, set up a new project, and downloaded the service account credentials. Then, I installed the Google API Node.js Client via npm install googleapis, which allowed for seamless backend communication with Google Sheets.
+
+**Axios and Node.js Setup:** After confirming Node.js installation, I initialized the Node project in our directory (npm init -y) and installed Axios (npm install axios) for managing HTTP requests.
+
+**Database Setup with PHPMyAdmin:** Using MAMP, I prepared a MySQL server environment and accessed PHPMyAdmin to create a new database, laying out the necessary tables for user data management.
+
+**React Frontend Initialization:** I created the UnityStock Hub frontend with create-react-app and started the application, which was served locally. This setup facilitated a live development environment for immediate feedback on changes.
+
+**Node.js Server Configuration:** I established a server subfolder within the React project for backend logic, housing a server.js file. Running node server.js from this location linked the frontend with the backend, completing the integration.
+
+## Development Process
+In the development of UnityStock Hub, my objective was to create a platform that streamlined user management and inventory control with a focus on user-friendliness and security. Here is an overview of the methodologies employed:
+
+### User Management System Development:
+
+**Registration and Login Interface:** A user-centric interface was developed for new users to register, capturing essential information such as name, email, and password. The backend was engineered to validate this data and securely store passwords using hashing techniques.
+![code](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/c60b5b35-4e2b-492c-a734-420ded4625ef)
+
+**Secure Authentication System:** The login functionality was designed with security in mind, verifying user credentials against stored data in the database. Successful authentication grants users access to their personalized dashboard, reinforcing the platform's security measures.
+
+**Logout Functionality:** I implemented a straightforward logout process, which securely clears the user's session or token on the client side, ensuring their session cannot be accessed unauthorizedly post-logout.
+
+### Inventory Management Capabilities:
+
+**Organizational Hierarchy:** A hierarchical structure was introduced for inventory items, allowing for the categorization under departments and subdepartments. This facilitates easier navigation and management of inventory.
+
+**CRUD Operations:** Full CRUD capabilities were integrated, enabling comprehensive management of inventory items, including adding, editing, and deleting item details.
+
+**Search Functionality:** A search feature was developed to expedite the process of locating specific inventory items, employing advanced indexing and querying techniques for instant and relevant search results.
+
+### Authorization and Access Control:
+
+**Landing Page and Access Restrictions:** An engaging landing page was crafted to serve as the gateway to the platform, outlining its features and advantages. Access control measures were implemented to ensure that only authenticated users, specifically employees, have the capability to edit inventory quantities and access restricted areas of the platform.
+![site-mockup-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6454aefe-30eb-415d-a9d4-6b176e983922)
+
+**Role-Based Access:** The platform utilizes role-based authorization to specify user permissions, ensuring actions are restricted according to the user's designated role within the organization. This system is instrumental in maintaining the platform's integrity and security.
