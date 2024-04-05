@@ -115,5 +115,31 @@ Deploying UnityStock Hub to a production environment, specifically on a cPanel h
 
 **File Upload:** Utilizing cPanel’s File Manager, I uploaded the application files to the designated directory on thehosting account.
 Dependency Installation: Through SSH access in cPanel, I navigated to the application directory to install all necessary dependencies for the Node.js application by running npm install.
+![site-mockup-3](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/f163868d-3ef1-43e2-9962-42f9ad0aa7a2)
 
 **Starting the Application:** To ensure the application ran continuously, even after closing the SSH session, I used PM2. Alternatively, running nohup node server.js & could also start the server in the background, but I opted for PM2 for its robust process management capabilities.
+
+## Testing Strategy
+
+For UnityStock Hub, I developed a comprehensive testing strategy aimed at ensuring the application's user experience and functionality were flawless before its official launch. This multi-layered approach was critical for uncovering and addressing any potential issues, guaranteeing the app's reliability and seamless performance.
+
+**User Flow Testing:**
+I initiated the process by conducting user flow tests, which involved inviting peers and potential users to perform specific tasks within the app, mimicking real-life scenarios. Observing their interactions allowed me to pinpoint any navigational challenges or impediments in task completion, ensuring the app’s navigation was intuitive and efficient.
+
+**Code and Security Validation:**
+I employed ESLint to validate the code quality and conform to best practices, which helped in automatically spotting and rectifying issues in the JavaScript codebase. This step was vital in maintaining high code standards and ensuring security.
+
+**Accessibility Testing:**
+![accessibility](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/84869993-24f9-4459-8dab-fa33d7d5d70a)
+
+To ensure the app was accessible to all users, including those with visual impairments, I utilized tools like WebAIM's Color Contrast Checker, making sure the app's color scheme was compliant with accessibility standards. A thorough review was also conducted to ensure adherence to the Web Content Accessibility Guidelines (WCAG), focusing on keyboard navigation and screen reader compatibility.
+
+**Performance Evaluation:**
+I used Clarity heatmaps to evaluate the app’s performance, identifying the most interacted sections, such as the login button, and pinpointing underutilized areas that required design optimization. Session recordings provided further insights into user navigation patterns, highlighting friction points and guiding enhancements for a more intuitive user experience.
+![testing](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/1e558ed6-020d-474b-8396-b1bd83faf540)
+
+**Responsive Design Testing:**
+Ensuring UnityStock Hub functioned impeccably across various devices and screen sizes was paramount. I tested the app on a range of devices, from smartphones to desktops, using both emulators and physical hardware. This phase was crucial for identifying any layout, navigation, or functionality issues arising from different screen dimensions.
+![site-mockup-4](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/32c204f6-5db8-401a-8530-3d6db41a5c8d)
+# Conclusion
+UnityStock Hub was my response to the complicated world of inventory management that plagues care homes. Conceived during my time at North Island College, it stands as a testament to the desire to streamline the burdensome processes tied to traditional inventory methods. Utilizing technologies like React.js, Axios, and Google Sheets, I transformed an often tedious task into a straightforward, efficient process. The once commonplace struggle with spreadsheets and manual tracking is now replaced by a system that allows healthcare staff to dedicate more time to what's truly important - the care of their residents. UnityStock Hub isn't merely a piece of software; it's my commitment to making inventory management simpler, more centralized, and interconnected. It's designed to ease the daily burdens of healthcare facilities, ensuring that their focus can remain on providing exceptional care.
