@@ -35,21 +35,21 @@ The target audience for UnityStock Hub was administrators and staff within healt
 The MVP of UnityStock Hub was designed to streamline healthcare inventory management with features such as administrative control for managing inventory, employee access to simplify daily tasks, Google Sheets integration for real-time tracking, and secure login mechanisms. Feedback played a pivotal role in shaping the project. Initial concepts aimed at developing a robust database system evolved significantly through brainstorming sessions on Jamboard, discussions, and presentations. This collaborative process highlighted the importance of spreadsheet integration for its accessibility and familiarity to users, steering UnityStock Hub towards a more user-focused solution.
 
 ### Iterative process
-Through iterative feedback from peer groups, which included pitch deck presentations and participatory sessions, UnityStock Hub evolved into a solution that truly addressed the challenges of healthcare inventory management. This journey not only fulfilled our objectives of creating an effective inventory management system but also underscored the value of incorporating user feedback into the development process, making UnityStock Hub a testament to the power of collaborative innovation.
+Through iterative feedback from peer groups, which included pitch deck presentations and participatory sessions, UnityStock Hub evolved into a solution that truly addressed the challenges of healthcare inventory management. This journey not only fulfilled objectives of creating an effective inventory management system but also underscored the value of incorporating user feedback into the development process, making UnityStock Hub a testament to the power of collaborative innovation.
 
 ### Technical Stack
- I carefully chose a technology stack to ensure our system was efficient, secure, and easy to use. I used React.js for the frontend to make the app responsive and intuitive, key for a smooth user experience in inventory management. Axios was my pick for handling HTTP requests, crucial for efficient data transfer and enabling real-time updates between the frontend and Google Sheets, which we used for accessible and manageable inventory data storage.
+ I carefully chose a technology stack to ensure system was efficient, secure, and easy to use. I used React.js for the frontend to make the app responsive and intuitive, key for a smooth user experience in inventory management. Axios was my pick for handling HTTP requests, crucial for efficient data transfer and enabling real-time updates between the frontend and Google Sheets, which we used for accessible and manageable inventory data storage.
 ![technology](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/99231425-b177-479c-84f6-97eae4ff8dc7)
 
 Additionally, I integrated a MySQL database for secure user data management, ensuring that all user information was handled safely within the system. For user authentication, secure mechanisms were implemented, considering OAuth for its robustness in protecting sensitive data and providing role-based access. The deployment was done on AWS cPanel hosting, chosen for its scalability, reliability, and user-friendly interface, guaranteeing the application was accessible and performed optimally.
 
 ## Design Process
-Designing UnityStock Hub was a journey focused on deeply understanding our users and crafting an interface that met their needs seamlessly. Initially, I created user personas, such as "Alice, the Kitchen Manager" and "James, the Dietary Aide," using insights from surveys and market research. These personas guided me in pinpointing essential features and functionalities to address their challenges and goals.
+Designing UnityStock Hub was a journey focused on deeply understanding users and crafting an interface that met their needs seamlessly. Initially, I created user personas, such as "Alice, the Kitchen Manager" and "James, the Dietary Aide," using insights from surveys and market research. These personas guided me in pinpointing essential features and functionalities to address their challenges and goals.
 ![user-persona](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/8730a465-89da-4f36-ab48-d85aec405273)
 
 Following this, I developed journey maps for each persona, tracing their interactions with UnityStock Hub from the initial recognition of a need, like checking inventory levels, to fulfilling that need through the platform. This step was crucial for identifying key touchpoints and areas for enhancing user experience.
 ![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0f34c9ec-2865-4c13-8306-80bb3d441889)
-To establish the website's visual direction, I compiled a moodboard with images, color schemes, and typography that matched our users' preferences and aimed to evoke the desired emotional tone. This moodboard served as the foundation for the website's design aesthetics.
+To establish the website's visual direction, I compiled a moodboard with images, color schemes, and typography that matched users' preferences and aimed to evoke the desired emotional tone. This moodboard served as the foundation for the website's design aesthetics.
 ![wireframe-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/18fdca5a-d4b7-4f24-b999-11e696ef6e39)
 
 ![wireframe-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6770726d-da82-44b7-893b-31db6b094dfe)
@@ -65,7 +65,7 @@ To create UnityStock Hub, I assembled a tech stack that ensured seamless communi
 
 **Google Sheets API Integration:** First, I activated the Google Sheets API through the Google Developers Console, set up a new project, and downloaded the service account credentials. Then, I installed the Google API Node.js Client via npm install googleapis, which allowed for seamless backend communication with Google Sheets.
 
-**Axios and Node.js Setup:** After confirming Node.js installation, I initialized the Node project in our directory (npm init -y) and installed Axios (npm install axios) for managing HTTP requests.
+**Axios and Node.js Setup:** After confirming Node.js installation, I initialized the Node project in the directory (npm init -y) and installed Axios (npm install axios) for managing HTTP requests.
 
 **Database Setup with PHPMyAdmin:** Using MAMP, I prepared a MySQL server environment and accessed PHPMyAdmin to create a new database, laying out the necessary tables for user data management.
 
@@ -99,3 +99,21 @@ In the development of UnityStock Hub, my objective was to create a platform that
 ![site-mockup-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6454aefe-30eb-415d-a9d4-6b176e983922)
 
 **Role-Based Access:** The platform utilizes role-based authorization to specify user permissions, ensuring actions are restricted according to the user's designated role within the organization. This system is instrumental in maintaining the platform's integrity and security.
+
+## Deployement Process
+Deploying UnityStock Hub to a production environment, specifically on a cPanel hosting platform, required careful planning and execution to ensure a seamless launch. Here’s how I navigated through the process:
+
+### Preparation for Deployment:
+
+**Update Configuration:** My first step was to update the application’s configuration for the production setting. This meant changing the base URL to the production domain and adding the homepage URL in the package.json file, ensuring the application would correctly resolve the domain once live.
+
+**Database Migration:** I then moved to import the application's database into cPanel’s database system. This involved exporting the database from thedevelopment environment and importing it into MySQL in cPanel.
+
+**Update Database Configuration:** Following the migration, I updated the database configuration within the application to reflect the production database's credentials, including its name, username, and password.
+
+### Application Deployment:
+
+**File Upload:** Utilizing cPanel’s File Manager, I uploaded the application files to the designated directory on thehosting account.
+Dependency Installation: Through SSH access in cPanel, I navigated to the application directory to install all necessary dependencies for the Node.js application by running npm install.
+
+**Starting the Application:** To ensure the application ran continuously, even after closing the SSH session, I used PM2. Alternatively, running nohup node server.js & could also start the server in the background, but I opted for PM2 for its robust process management capabilities.
