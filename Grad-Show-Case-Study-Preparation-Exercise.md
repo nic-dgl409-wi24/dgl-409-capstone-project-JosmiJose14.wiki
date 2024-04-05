@@ -50,8 +50,12 @@ Designing UnityStock Hub was a journey focused on deeply understanding our users
 Following this, I developed journey maps for each persona, tracing their interactions with UnityStock Hub from the initial recognition of a need, like checking inventory levels, to fulfilling that need through the platform. This step was crucial for identifying key touchpoints and areas for enhancing user experience.
 ![moodboard](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/0f34c9ec-2865-4c13-8306-80bb3d441889)
 To establish the website's visual direction, I compiled a moodboard with images, color schemes, and typography that matched our users' preferences and aimed to evoke the desired emotional tone. This moodboard served as the foundation for the website's design aesthetics.
+![wireframe-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/18fdca5a-d4b7-4f24-b999-11e696ef6e39)
 
+![wireframe-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/6770726d-da82-44b7-893b-31db6b094dfe)
 
 Then, I moved on to wireframing, laying out the basic structure and components of UnityStock Hub. This phase focused on element placement and navigational flow, ensuring the design met the user needs identified earlier.
+![mockup-1](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/5aca3203-376e-4a80-884a-96719306e5ab)
+![mockup-2](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/eebd3a05-31d2-448f-8d0d-109b6fada3a8)
 
 Finally, I created detailed mockups, adding color and refining UI elements to bring the design to life, based on the moodboard and wireframes. These mockups offered a realistic preview of the website's look and feel, ready for user testing and feedback. Each step, from persona creation to mockup design, was pivotal in shaping UnityStock Hub into a user-centric, visually appealing, and effective inventory management tool for healthcare facilities.
