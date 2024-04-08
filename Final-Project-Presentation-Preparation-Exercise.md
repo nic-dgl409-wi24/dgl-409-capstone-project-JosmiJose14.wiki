@@ -33,3 +33,5 @@ Provide a quick overview of UnityStock Hub, highlighting its innovation in inven
 Q&A (2 minutes):
 
 Invite questions from the audience, demonstrating depth of knowledge and openness to further discussion.
+
+[Unitystock Hub- final.pptx](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/files/14901059/Unitystock.Hub-.final.pptx)
