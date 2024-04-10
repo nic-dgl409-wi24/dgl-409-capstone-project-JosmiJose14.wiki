@@ -114,8 +114,8 @@ Using Ride Connect is as smooth as sliding into fresh sheets. The UI is clean an
 
 Fine-tuning Ride Connect to hit all the right notes involved listening closely to what users had to say and then acting on it. It’s like they’ve been in a continuous conversation with their audience, tweaking and improving. 
 
-Priya  - Project Abundance
-https://pmenezes.imgd.ca/dgl409.pmenezes.imgd.ca/dgl-409-capstone-project-pmenezes3094/front-end/pages/login-view.php
+# Priya  - Project Abundance
+_https://pmenezes.imgd.ca/dgl409.pmenezes.imgd.ca/dgl-409-capstone-project-pmenezes3094/front-end/pages/login-view.php_
 
 1.	Organize all kind of data.
 2.	Done deep research in target audience and pain points.
