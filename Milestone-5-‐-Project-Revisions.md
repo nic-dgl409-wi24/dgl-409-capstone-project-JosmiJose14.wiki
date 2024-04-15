@@ -26,9 +26,18 @@ The UnityStock Hub has been crafted with a suite of functionalities tailored to 
 * Profile Management: The platform provides administrators with an easy-to-navigate interface for updating their professional profiles. This functionality ensures that an administrator's profile reflects the most current information, crucial for maintaining an accurate and professional system.
 
 * Inventory Supervision and Modification: Administrators are endowed with comprehensive tools for detailed inventory oversight. This includes the capability to edit or delete inventory items, ensuring that inventory data remains accurate and up-to-date, which is vital for effective inventory management.
-![Beige Minimalist Letter and Planner Pages Mockup Instagram Post (2400 x 1260 px)](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/51719132-9f6c-4569-8163-ec9dda1d8b4e)
 
 * Secure Logout: Security is paramount in the UnityStock Hub. The secure logout feature safeguards user data by ensuring that administrators can exit their session without compromising any sensitive information.
+## Delete Functionality with Confirmation Popup
+
+I've implemented a delete functionality that aligns with UnityStock Hub’s design ethos. When an administrator opts to remove an item from the inventory, a confirmation popup appears. This dialog box is not only consistent with the overall aesthetic of UnityStock Hub but also serves as a crucial step to prevent accidental deletions. It asks the user to confirm their action, ensuring they have a moment to review their decision.
+
+The popup's design is simple and clear, with two options: 'Confirm' and 'Close'. This provides a straightforward choice, making the process intuitive for all users. The use of language within the popup is designed to be unambiguous, which minimizes user errors and enhances the overall user experience.
+
+The popup itself is a modal window that dims the background content of UnityStock Hub, focusing the user’s attention on the confirmation action required. The colors and fonts used are consistent with those on the rest of the site, maintaining a seamless look and feel.
+
+
+![Delete](https://github.com/nic-dgl409-wi24/dgl-409-capstone-project-JosmiJose14/assets/12296093/51719132-9f6c-4569-8163-ec9dda1d8b4e)
 
 ### Employee Interactions
 
